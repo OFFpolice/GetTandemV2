@@ -1,2 +1,2 @@
-# GetTandemV2
-GetTandemV2
+# GetTandem
+GetTandem

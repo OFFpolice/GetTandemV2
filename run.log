@@ -1,0 +1,1545 @@
+2026-11-28 00:07:32,418 - root - WARNING - Redis недоступен, используется встроенный in-memory кеш
+2026-11-28 00:07:46,737 - root - WARNING - Redis недоступен, используется встроенный in-memory кеш
+2026-11-28 02:15:56,426 - redis.connection - WARNING - Server/proxy at 127.0.0.1:6379 does not support HELLO (RESP3). Falling back to RESP2. To silence this warning, set protocol=2 explicitly or upgrade your server/proxy. Module commands (JSON, Search, TimeSeries, Bloom, vector sets) do not adapt their response parsers after automatic fallback; set protocol=2 explicitly before using them.
+2026-11-28 02:15:56,529 - root - CRITICAL - Успешный запуск (aiogram 3)
+2026-11-28 02:15:56,538 - root - CRITICAL - Загружен файл конфигурации: {'adminGroup': '-', 'msgGroup': '-', 'notifyType': '1', 'rejectText': ['В этой подборке уже нет мест, выберите другую', 'Не соответствует тематике', 'Низкое качество контента', 'Недостаточно просмотров'], 'restrict_limit': '60'}
+2026-11-28 02:15:56,540 - apscheduler.scheduler - INFO - Scheduler started
+2026-11-28 02:15:56,541 - apscheduler.scheduler - INFO - Added job "convoyDriving" to job store "default"
+2026-11-28 02:15:56,541 - root - CRITICAL - Время выполнения планировщика: convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 08:45:56 CST)
+2026-11-28 02:15:57,188 - aiogram.dispatcher - INFO - Start polling
+2026-11-28 02:15:57,266 - aiogram.dispatcher - INFO - Run polling for bot @GetTandemBot id=9228971316 - 'GetTandem'
+2026-11-28 02:16:30,769 - root - INFO - r/channel
+2026-11-28 02:16:31,076 - aiogram.event - INFO - Update id=924769382 is handled. Duration 310 ms by bot id=9228971316
+2026-11-28 02:16:33,018 - root - INFO - r/channel_fleet?fleet=1
+2026-11-28 02:16:33,157 - aiogram.event - INFO - Update id=924769383 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 02:16:36,012 - root - INFO - r/channel
+2026-11-28 02:16:36,128 - aiogram.event - INFO - Update id=924769384 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:16:36,773 - root - INFO - r/index
+2026-11-28 02:16:36,953 - aiogram.event - INFO - Update id=924769385 is handled. Duration 185 ms by bot id=9228971316
+2026-11-28 02:17:00,739 - aiogram.event - INFO - Update id=924769386 is handled. Duration 197 ms by bot id=9228971316
+2026-11-28 02:17:27,153 - root - INFO - r/channel
+2026-11-28 02:17:27,290 - aiogram.event - INFO - Update id=924769387 is handled. Duration 140 ms by bot id=9228971316
+2026-11-28 02:17:28,420 - root - INFO - r/index
+2026-11-28 02:17:28,548 - aiogram.event - INFO - Update id=924769388 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 02:22:04,718 - root - INFO - r/channel
+2026-11-28 02:22:04,845 - aiogram.event - INFO - Update id=924769389 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 02:22:05,883 - root - INFO - r/index
+2026-11-28 02:22:05,991 - aiogram.event - INFO - Update id=924769390 is handled. Duration 111 ms by bot id=9228971316
+2026-11-28 02:22:06,800 - root - INFO - r/channel
+2026-11-28 02:22:06,943 - aiogram.event - INFO - Update id=924769391 is handled. Duration 147 ms by bot id=9228971316
+2026-11-28 02:22:07,819 - root - INFO - r/channel_fleet?fleet=1
+2026-11-28 02:22:07,958 - aiogram.event - INFO - Update id=924769392 is handled. Duration 143 ms by bot id=9228971316
+2026-11-28 02:22:09,263 - root - INFO - r/channel
+2026-11-28 02:22:09,367 - aiogram.event - INFO - Update id=924769393 is handled. Duration 107 ms by bot id=9228971316
+2026-11-28 02:22:10,367 - root - INFO - r/index
+2026-11-28 02:22:10,543 - aiogram.event - INFO - Update id=924769394 is handled. Duration 180 ms by bot id=9228971316
+2026-11-28 02:22:19,505 - root - INFO - r/channel
+2026-11-28 02:22:19,615 - aiogram.event - INFO - Update id=924769395 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 02:22:20,904 - root - INFO - r/index
+2026-11-28 02:22:21,102 - aiogram.event - INFO - Update id=924769396 is handled. Duration 201 ms by bot id=9228971316
+2026-11-28 02:22:22,166 - root - INFO - r/instruction
+2026-11-28 02:22:22,297 - aiogram.event - INFO - Update id=924769397 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 02:22:23,445 - root - INFO - r/index
+2026-11-28 02:22:23,654 - aiogram.event - INFO - Update id=924769398 is handled. Duration 217 ms by bot id=9228971316
+2026-11-28 02:22:25,901 - root - INFO - r/channel
+2026-11-28 02:22:26,030 - aiogram.event - INFO - Update id=924769399 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 02:22:27,487 - root - INFO - r/index
+2026-11-28 02:22:27,598 - aiogram.event - INFO - Update id=924769400 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:22:28,519 - root - INFO - r/instruction
+2026-11-28 02:22:28,641 - aiogram.event - INFO - Update id=924769401 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 02:22:29,821 - root - INFO - r/index
+2026-11-28 02:22:29,936 - aiogram.event - INFO - Update id=924769402 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:26:47,286 - root - INFO - r/channel
+2026-11-28 02:26:47,499 - aiogram.event - INFO - Update id=924769403 is handled. Duration 217 ms by bot id=9228971316
+2026-11-28 02:26:48,864 - root - INFO - r/index
+2026-11-28 02:26:49,015 - aiogram.event - INFO - Update id=924769404 is handled. Duration 158 ms by bot id=9228971316
+2026-11-28 02:29:19,364 - root - INFO - r/channel
+2026-11-28 02:29:19,490 - aiogram.event - INFO - Update id=924769405 is handled. Duration 130 ms by bot id=9228971316
+2026-11-28 02:29:20,726 - root - INFO - r/index
+2026-11-28 02:29:20,840 - aiogram.event - INFO - Update id=924769406 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 02:38:32,788 - root - INFO - r/channel
+2026-11-28 02:38:32,932 - aiogram.event - INFO - Update id=924769407 is handled. Duration 148 ms by bot id=9228971316
+2026-11-28 02:38:33,881 - root - INFO - r/index
+2026-11-28 02:38:33,990 - aiogram.event - INFO - Update id=924769408 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 02:38:42,945 - aiogram.event - INFO - Update id=924769409 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 02:38:44,149 - root - INFO - a/car
+2026-11-28 02:38:44,278 - aiogram.event - INFO - Update id=924769410 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 02:38:45,388 - root - INFO - a/car_channel
+2026-11-28 02:38:45,626 - aiogram.event - INFO - Update id=924769411 is handled. Duration 248 ms by bot id=9228971316
+2026-11-28 02:38:47,289 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:38:47,406 - aiogram.event - INFO - Update id=924769412 is handled. Duration 121 ms by bot id=9228971316
+2026-11-28 02:38:53,200 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:38:53,438 - aiogram.event - INFO - Update id=924769413 is handled. Duration 388 ms by bot id=9228971316
+2026-11-28 02:38:55,213 - apscheduler.scheduler - INFO - Removed job a8f52d1c529b4dbeb778f7a0df833329
+2026-11-28 02:38:55,213 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:38:55 CST], next run at: 2026-11-28 08:38:55 CST)" (scheduled at 2026-11-28 08:38:55.196991+08:00)
+2026-11-28 02:38:55,240 - root - INFO - a/car_fleet?fleet=2
+2026-11-28 02:38:55,308 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:38:55 CST], next run at: 2026-11-28 08:38:55 CST)" executed successfully
+2026-11-28 02:38:55,518 - aiogram.event - INFO - Update id=924769414 is handled. Duration 282 ms by bot id=9228971316
+2026-11-28 02:38:56,438 - root - INFO - a/car_ch_state?fleet=2&state=0
+2026-11-28 02:38:56,657 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:38:56,790 - aiogram.event - INFO - Update id=924769415 is handled. Duration 355 ms by bot id=9228971316
+2026-11-28 02:38:58,668 - apscheduler.scheduler - INFO - Removed job 39650d8acc954f0dbf40e251082cfd33
+2026-11-28 02:38:58,668 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:38:58 CST], next run at: 2026-11-28 08:38:58 CST)" (scheduled at 2026-11-28 08:38:58.656256+08:00)
+2026-11-28 02:38:58,829 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:38:58 CST], next run at: 2026-11-28 08:38:58 CST)" executed successfully
+2026-11-28 02:39:02,280 - root - INFO - a/car_channel
+2026-11-28 02:39:02,469 - aiogram.event - INFO - Update id=924769416 is handled. Duration 193 ms by bot id=9228971316
+2026-11-28 02:39:06,710 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:39:06,829 - aiogram.event - INFO - Update id=924769417 is handled. Duration 122 ms by bot id=9228971316
+2026-11-28 02:39:11,005 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:39:11,209 - aiogram.event - INFO - Update id=924769418 is handled. Duration 340 ms by bot id=9228971316
+2026-11-28 02:39:12,848 - root - INFO - a/car_fleet?fleet=3
+2026-11-28 02:39:12,970 - aiogram.event - INFO - Update id=924769419 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:39:13,007 - apscheduler.scheduler - INFO - Removed job f85b28ff47504b909e910816483c9923
+2026-11-28 02:39:13,007 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:39:13 CST], next run at: 2026-11-28 08:39:13 CST)" (scheduled at 2026-11-28 08:39:13.004798+08:00)
+2026-11-28 02:39:13,093 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:39:13 CST], next run at: 2026-11-28 08:39:13 CST)" executed successfully
+2026-11-28 02:39:14,207 - root - INFO - a/car_ch_state?fleet=3&state=0
+2026-11-28 02:39:14,336 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:39:14,449 - aiogram.event - INFO - Update id=924769420 is handled. Duration 245 ms by bot id=9228971316
+2026-11-28 02:39:15,513 - root - INFO - a/car_channel
+2026-11-28 02:39:15,644 - aiogram.event - INFO - Update id=924769421 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 02:39:16,343 - apscheduler.scheduler - INFO - Removed job 50422ddc82ae448abfc609f21de7bcd9
+2026-11-28 02:39:16,343 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:39:16 CST], next run at: 2026-11-28 08:39:16 CST)" (scheduled at 2026-11-28 08:39:16.335715+08:00)
+2026-11-28 02:39:16,441 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:39:16 CST], next run at: 2026-11-28 08:39:16 CST)" executed successfully
+2026-11-28 02:39:17,566 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:39:17,688 - aiogram.event - INFO - Update id=924769422 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 02:39:23,258 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:39:23,472 - aiogram.event - INFO - Update id=924769423 is handled. Duration 1019 ms by bot id=9228971316
+2026-11-28 02:39:24,798 - root - INFO - a/car_fleet?fleet=4
+2026-11-28 02:39:24,925 - aiogram.event - INFO - Update id=924769424 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 02:39:25,259 - apscheduler.scheduler - INFO - Removed job 0287a07427c34ae8bc934bf8f068d233
+2026-11-28 02:39:25,260 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:39:25 CST], next run at: 2026-11-28 08:39:25 CST)" (scheduled at 2026-11-28 08:39:25.257896+08:00)
+2026-11-28 02:39:25,355 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:39:25 CST], next run at: 2026-11-28 08:39:25 CST)" executed successfully
+2026-11-28 02:39:25,962 - root - INFO - a/car_input?k=total&id=4
+2026-11-28 02:39:26,064 - aiogram.event - INFO - Update id=924769425 is handled. Duration 107 ms by bot id=9228971316
+2026-11-28 02:39:37,007 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:39:37,241 - aiogram.event - INFO - Update id=924769426 is handled. Duration 398 ms by bot id=9228971316
+2026-11-28 02:39:39,013 - apscheduler.scheduler - INFO - Removed job 9a2cf5eb3f894530ace69c08873c8630
+2026-11-28 02:39:39,013 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:39:39 CST], next run at: 2026-11-28 08:39:39 CST)" (scheduled at 2026-11-28 08:39:39.007092+08:00)
+2026-11-28 02:39:39,144 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:39:39 CST], next run at: 2026-11-28 08:39:39 CST)" executed successfully
+2026-11-28 02:39:39,845 - root - INFO - a/car_ch_state?fleet=4&state=0
+2026-11-28 02:39:39,966 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:39:40,080 - aiogram.event - INFO - Update id=924769427 is handled. Duration 237 ms by bot id=9228971316
+2026-11-28 02:39:41,966 - apscheduler.scheduler - INFO - Removed job 6a336433f2014f35a66c8c61ed5ac777
+2026-11-28 02:39:41,966 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:39:41 CST], next run at: 2026-11-28 08:39:41 CST)" (scheduled at 2026-11-28 08:39:41.965997+08:00)
+2026-11-28 02:39:41,978 - root - INFO - a/car_channel
+2026-11-28 02:39:42,056 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:39:41 CST], next run at: 2026-11-28 08:39:41 CST)" executed successfully
+2026-11-28 02:39:42,108 - aiogram.event - INFO - Update id=924769428 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 02:39:49,634 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:39:49,745 - aiogram.event - INFO - Update id=924769429 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 02:39:56,369 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:39:56,583 - aiogram.event - INFO - Update id=924769430 is handled. Duration 348 ms by bot id=9228971316
+2026-11-28 02:39:58,384 - apscheduler.scheduler - INFO - Removed job 2feb37a7161844dda370c1170d9658f4
+2026-11-28 02:39:58,385 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:39:58 CST], next run at: 2026-11-28 08:39:58 CST)" (scheduled at 2026-11-28 08:39:58.369003+08:00)
+2026-11-28 02:39:58,506 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:39:58 CST], next run at: 2026-11-28 08:39:58 CST)" executed successfully
+2026-11-28 02:39:59,366 - root - INFO - a/car_fleet?fleet=5
+2026-11-28 02:39:59,475 - aiogram.event - INFO - Update id=924769431 is handled. Duration 113 ms by bot id=9228971316
+2026-11-28 02:40:03,948 - root - INFO - a/car_input?k=minSub&id=5
+2026-11-28 02:40:04,075 - aiogram.event - INFO - Update id=924769432 is handled. Duration 131 ms by bot id=9228971316
+2026-11-28 02:40:08,482 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:08,693 - aiogram.event - INFO - Update id=924769433 is handled. Duration 342 ms by bot id=9228971316
+2026-11-28 02:40:10,494 - apscheduler.scheduler - INFO - Removed job cc3ccb677f9242bb9968ca7635aadaeb
+2026-11-28 02:40:10,494 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:40:10 CST], next run at: 2026-11-28 08:40:10 CST)" (scheduled at 2026-11-28 08:40:10.482000+08:00)
+2026-11-28 02:40:10,587 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:40:10 CST], next run at: 2026-11-28 08:40:10 CST)" executed successfully
+2026-11-28 02:40:12,170 - root - INFO - a/car_ch_state?fleet=5&state=0
+2026-11-28 02:40:12,396 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:12,619 - aiogram.event - INFO - Update id=924769434 is handled. Duration 453 ms by bot id=9228971316
+2026-11-28 02:40:13,771 - root - INFO - a/car_channel
+2026-11-28 02:40:14,018 - aiogram.event - INFO - Update id=924769435 is handled. Duration 251 ms by bot id=9228971316
+2026-11-28 02:40:14,408 - apscheduler.scheduler - INFO - Removed job de4457d0b14f4aabb081b237022610a0
+2026-11-28 02:40:14,411 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:40:14 CST], next run at: 2026-11-28 08:40:14 CST)" (scheduled at 2026-11-28 08:40:14.396301+08:00)
+2026-11-28 02:40:14,505 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:40:14 CST], next run at: 2026-11-28 08:40:14 CST)" executed successfully
+2026-11-28 02:40:17,651 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:40:17,761 - aiogram.event - INFO - Update id=924769436 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 02:40:21,055 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:21,263 - aiogram.event - INFO - Update id=924769437 is handled. Duration 345 ms by bot id=9228971316
+2026-11-28 02:40:23,061 - apscheduler.scheduler - INFO - Removed job fc73edbef559449bae8dbb771e3b0c22
+2026-11-28 02:40:23,061 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:40:23 CST], next run at: 2026-11-28 08:40:23 CST)" (scheduled at 2026-11-28 08:40:23.055453+08:00)
+2026-11-28 02:40:23,146 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:40:23 CST], next run at: 2026-11-28 08:40:23 CST)" executed successfully
+2026-11-28 02:40:24,389 - root - INFO - a/car_fleet?fleet=6
+2026-11-28 02:40:24,514 - aiogram.event - INFO - Update id=924769438 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 02:40:32,677 - root - INFO - a/car_input?k=minSub&id=6
+2026-11-28 02:40:32,795 - aiogram.event - INFO - Update id=924769439 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:40:35,465 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:35,680 - aiogram.event - INFO - Update id=924769440 is handled. Duration 347 ms by bot id=9228971316
+2026-11-28 02:40:37,470 - apscheduler.scheduler - INFO - Removed job fa6585aeb73e486d807d19540c00a011
+2026-11-28 02:40:37,470 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:40:37 CST], next run at: 2026-11-28 08:40:37 CST)" (scheduled at 2026-11-28 08:40:37.464972+08:00)
+2026-11-28 02:40:37,580 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:40:37 CST], next run at: 2026-11-28 08:40:37 CST)" executed successfully
+2026-11-28 02:40:39,191 - root - INFO - a/car_ch_state?fleet=6&state=0
+2026-11-28 02:40:39,321 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:39,430 - aiogram.event - INFO - Update id=924769441 is handled. Duration 244 ms by bot id=9228971316
+2026-11-28 02:40:40,611 - root - INFO - a/car_channel
+2026-11-28 02:40:40,749 - aiogram.event - INFO - Update id=924769442 is handled. Duration 144 ms by bot id=9228971316
+2026-11-28 02:40:41,325 - apscheduler.scheduler - INFO - Removed job ae0f066f606e4d4fa36e2d6665a87312
+2026-11-28 02:40:41,325 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:40:41 CST], next run at: 2026-11-28 08:40:41 CST)" (scheduled at 2026-11-28 08:40:41.320975+08:00)
+2026-11-28 02:40:41,437 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:40:41 CST], next run at: 2026-11-28 08:40:41 CST)" executed successfully
+2026-11-28 02:40:45,090 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:40:45,205 - aiogram.event - INFO - Update id=924769443 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:40:51,347 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:51,559 - aiogram.event - INFO - Update id=924769444 is handled. Duration 357 ms by bot id=9228971316
+2026-11-28 02:40:53,084 - root - INFO - a/car_fleet?fleet=7
+2026-11-28 02:40:53,203 - aiogram.event - INFO - Update id=924769445 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 02:40:53,360 - apscheduler.scheduler - INFO - Removed job bdbbdf14e6344df0a8fefeb2f75f9901
+2026-11-28 02:40:53,361 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:40:53 CST], next run at: 2026-11-28 08:40:53 CST)" (scheduled at 2026-11-28 08:40:53.346993+08:00)
+2026-11-28 02:40:53,456 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:40:53 CST], next run at: 2026-11-28 08:40:53 CST)" executed successfully
+2026-11-28 02:40:54,535 - root - INFO - a/car_input?k=minSub&id=7
+2026-11-28 02:40:54,655 - aiogram.event - INFO - Update id=924769446 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 02:40:57,141 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:57,351 - aiogram.event - INFO - Update id=924769447 is handled. Duration 348 ms by bot id=9228971316
+2026-11-28 02:40:58,988 - root - INFO - a/car_ch_state?fleet=7&state=0
+2026-11-28 02:40:59,153 - apscheduler.scheduler - INFO - Removed job 38fbfd44f9474d989ddfbb328cbad01c
+2026-11-28 02:40:59,153 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:40:59 CST], next run at: 2026-11-28 08:40:59 CST)" (scheduled at 2026-11-28 08:40:59.141488+08:00)
+2026-11-28 02:40:59,224 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:40:59,340 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:40:59 CST], next run at: 2026-11-28 08:40:59 CST)" executed successfully
+2026-11-28 02:40:59,436 - aiogram.event - INFO - Update id=924769448 is handled. Duration 451 ms by bot id=9228971316
+2026-11-28 02:41:00,514 - root - INFO - a/car_channel
+2026-11-28 02:41:00,700 - aiogram.event - INFO - Update id=924769449 is handled. Duration 193 ms by bot id=9228971316
+2026-11-28 02:41:01,234 - apscheduler.scheduler - INFO - Removed job 2bfb020347a24e608db8e50a727841f7
+2026-11-28 02:41:01,234 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:01 CST], next run at: 2026-11-28 08:41:01 CST)" (scheduled at 2026-11-28 08:41:01.224284+08:00)
+2026-11-28 02:41:01,351 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:01 CST], next run at: 2026-11-28 08:41:01 CST)" executed successfully
+2026-11-28 02:41:04,039 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:41:04,152 - aiogram.event - INFO - Update id=924769450 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:41:08,743 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:41:08,985 - aiogram.event - INFO - Update id=924769451 is handled. Duration 392 ms by bot id=9228971316
+2026-11-28 02:41:10,758 - apscheduler.scheduler - INFO - Removed job 602ebeddd0384f2bbfb7237d30b578d3
+2026-11-28 02:41:10,758 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:10 CST], next run at: 2026-11-28 08:41:10 CST)" (scheduled at 2026-11-28 08:41:10.742863+08:00)
+2026-11-28 02:41:10,869 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:10 CST], next run at: 2026-11-28 08:41:10 CST)" executed successfully
+2026-11-28 02:41:11,691 - root - INFO - a/car_fleet?fleet=8
+2026-11-28 02:41:11,803 - aiogram.event - INFO - Update id=924769452 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:41:13,112 - root - INFO - a/car_input?k=minSub&id=8
+2026-11-28 02:41:13,240 - aiogram.event - INFO - Update id=924769453 is handled. Duration 131 ms by bot id=9228971316
+2026-11-28 02:41:14,955 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:41:15,169 - aiogram.event - INFO - Update id=924769454 is handled. Duration 345 ms by bot id=9228971316
+2026-11-28 02:41:16,443 - root - INFO - a/car_ch_state?fleet=8&state=0
+2026-11-28 02:41:16,593 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:41:16,723 - aiogram.event - INFO - Update id=924769455 is handled. Duration 284 ms by bot id=9228971316
+2026-11-28 02:41:16,962 - apscheduler.scheduler - INFO - Removed job 701ebd7fb1e64a7594a93f878bdf0bbc
+2026-11-28 02:41:16,962 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:16 CST], next run at: 2026-11-28 08:41:16 CST)" (scheduled at 2026-11-28 08:41:16.955528+08:00)
+2026-11-28 02:41:17,062 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:16 CST], next run at: 2026-11-28 08:41:16 CST)" executed successfully
+2026-11-28 02:41:18,552 - root - INFO - a/car_channel
+2026-11-28 02:41:18,599 - apscheduler.scheduler - INFO - Removed job 96f5c72229a4406a97e200d5def05f51
+2026-11-28 02:41:18,600 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:18 CST], next run at: 2026-11-28 08:41:18 CST)" (scheduled at 2026-11-28 08:41:18.592265+08:00)
+2026-11-28 02:41:18,684 - aiogram.event - INFO - Update id=924769456 is handled. Duration 138 ms by bot id=9228971316
+2026-11-28 02:41:18,691 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:18 CST], next run at: 2026-11-28 08:41:18 CST)" executed successfully
+2026-11-28 02:41:30,045 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:41:30,189 - aiogram.event - INFO - Update id=924769457 is handled. Duration 146 ms by bot id=9228971316
+2026-11-28 02:41:34,512 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:41:34,773 - aiogram.event - INFO - Update id=924769458 is handled. Duration 585 ms by bot id=9228971316
+2026-11-28 02:41:36,522 - apscheduler.scheduler - INFO - Removed job 18d04e869dbf443a84c8a8bf859d1ec9
+2026-11-28 02:41:36,523 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:36 CST], next run at: 2026-11-28 08:41:36 CST)" (scheduled at 2026-11-28 08:41:36.512522+08:00)
+2026-11-28 02:41:36,619 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:36 CST], next run at: 2026-11-28 08:41:36 CST)" executed successfully
+2026-11-28 02:41:36,630 - root - INFO - a/car_fleet?fleet=9
+2026-11-28 02:41:36,748 - aiogram.event - INFO - Update id=924769459 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 02:41:38,295 - root - INFO - a/car_input?k=minSub&id=9
+2026-11-28 02:41:38,396 - aiogram.event - INFO - Update id=924769460 is handled. Duration 105 ms by bot id=9228971316
+2026-11-28 02:41:41,682 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:41:42,131 - aiogram.event - INFO - Update id=924769461 is handled. Duration 659 ms by bot id=9228971316
+2026-11-28 02:41:43,689 - apscheduler.scheduler - INFO - Removed job 4d52dc4404f643838673517e96ca94f0
+2026-11-28 02:41:43,690 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:43 CST], next run at: 2026-11-28 08:41:43 CST)" (scheduled at 2026-11-28 08:41:43.682727+08:00)
+2026-11-28 02:41:43,787 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:43 CST], next run at: 2026-11-28 08:41:43 CST)" executed successfully
+2026-11-28 02:41:49,842 - root - INFO - a/car_input?k=minRead&id=9
+2026-11-28 02:41:49,959 - aiogram.event - INFO - Update id=924769462 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 02:41:51,517 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:41:51,726 - aiogram.event - INFO - Update id=924769463 is handled. Duration 343 ms by bot id=9228971316
+2026-11-28 02:41:53,523 - apscheduler.scheduler - INFO - Removed job d0965a0bf68f419fb50ffc031704b8bc
+2026-11-28 02:41:53,523 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:53 CST], next run at: 2026-11-28 08:41:53 CST)" (scheduled at 2026-11-28 08:41:53.516959+08:00)
+2026-11-28 02:41:53,627 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:53 CST], next run at: 2026-11-28 08:41:53 CST)" executed successfully
+2026-11-28 02:41:54,275 - root - INFO - a/car_ch_state?fleet=9&state=0
+2026-11-28 02:41:54,414 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:41:54,545 - aiogram.event - INFO - Update id=924769464 is handled. Duration 277 ms by bot id=9228971316
+2026-11-28 02:41:56,028 - root - INFO - a/car_channel
+2026-11-28 02:41:56,140 - aiogram.event - INFO - Update id=924769465 is handled. Duration 116 ms by bot id=9228971316
+2026-11-28 02:41:56,415 - apscheduler.scheduler - INFO - Removed job 3e0d9bc823c14fe08358b07a325c0353
+2026-11-28 02:41:56,415 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:41:56 CST], next run at: 2026-11-28 08:41:56 CST)" (scheduled at 2026-11-28 08:41:56.414522+08:00)
+2026-11-28 02:41:56,554 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:41:56 CST], next run at: 2026-11-28 08:41:56 CST)" executed successfully
+2026-11-28 02:42:02,148 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:42:02,335 - aiogram.event - INFO - Update id=924769466 is handled. Duration 191 ms by bot id=9228971316
+2026-11-28 02:42:06,326 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:42:06,527 - aiogram.event - INFO - Update id=924769467 is handled. Duration 337 ms by bot id=9228971316
+2026-11-28 02:42:08,330 - apscheduler.scheduler - INFO - Removed job 90d98391dc4245299c0ee549d4f6c430
+2026-11-28 02:42:08,330 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:42:08 CST], next run at: 2026-11-28 08:42:08 CST)" (scheduled at 2026-11-28 08:42:08.325740+08:00)
+2026-11-28 02:42:08,470 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:42:08 CST], next run at: 2026-11-28 08:42:08 CST)" executed successfully
+2026-11-28 02:42:08,933 - root - INFO - a/car_fleet?fleet=10
+2026-11-28 02:42:09,063 - aiogram.event - INFO - Update id=924769468 is handled. Duration 138 ms by bot id=9228971316
+2026-11-28 02:42:11,404 - root - INFO - a/car_input?k=minSub&id=10
+2026-11-28 02:42:11,516 - aiogram.event - INFO - Update id=924769469 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 02:42:15,970 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:42:16,212 - aiogram.event - INFO - Update id=924769470 is handled. Duration 384 ms by bot id=9228971316
+2026-11-28 02:42:17,977 - apscheduler.scheduler - INFO - Removed job 3c248e79af3440438442b0f2ffb08bf3
+2026-11-28 02:42:17,979 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:42:17 CST], next run at: 2026-11-28 08:42:17 CST)" (scheduled at 2026-11-28 08:42:17.970500+08:00)
+2026-11-28 02:42:18,104 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:42:17 CST], next run at: 2026-11-28 08:42:17 CST)" executed successfully
+2026-11-28 02:42:20,145 - root - INFO - a/car_input?k=minRead&id=10
+2026-11-28 02:42:20,266 - aiogram.event - INFO - Update id=924769471 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 02:42:23,205 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:42:23,438 - aiogram.event - INFO - Update id=924769472 is handled. Duration 420 ms by bot id=9228971316
+2026-11-28 02:42:25,206 - apscheduler.scheduler - INFO - Removed job 9507286c14e44156b7b49c1529117b24
+2026-11-28 02:42:25,206 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:42:25 CST], next run at: 2026-11-28 08:42:25 CST)" (scheduled at 2026-11-28 08:42:25.205366+08:00)
+2026-11-28 02:42:25,317 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:42:25 CST], next run at: 2026-11-28 08:42:25 CST)" executed successfully
+2026-11-28 02:42:25,351 - root - INFO - a/car_ch_state?fleet=10&state=0
+2026-11-28 02:42:25,472 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:42:25,586 - aiogram.event - INFO - Update id=924769473 is handled. Duration 238 ms by bot id=9228971316
+2026-11-28 02:42:27,473 - apscheduler.scheduler - INFO - Removed job 9f24b03569714c248e1dcab885b6a7c6
+2026-11-28 02:42:27,473 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:42:27 CST], next run at: 2026-11-28 08:42:27 CST)" (scheduled at 2026-11-28 08:42:27.472543+08:00)
+2026-11-28 02:42:27,581 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:42:27 CST], next run at: 2026-11-28 08:42:27 CST)" executed successfully
+2026-11-28 02:42:28,851 - root - INFO - a/car_channel
+2026-11-28 02:42:29,011 - aiogram.event - INFO - Update id=924769474 is handled. Duration 165 ms by bot id=9228971316
+2026-11-28 02:43:00,923 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:43:01,035 - aiogram.event - INFO - Update id=924769475 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:43:04,058 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:04,275 - aiogram.event - INFO - Update id=924769476 is handled. Duration 351 ms by bot id=9228971316
+2026-11-28 02:43:06,058 - apscheduler.scheduler - INFO - Removed job 65113b8e38e445c3b7395078b639c6fa
+2026-11-28 02:43:06,059 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:06 CST], next run at: 2026-11-28 08:43:06 CST)" (scheduled at 2026-11-28 08:43:06.058116+08:00)
+2026-11-28 02:43:06,174 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:06 CST], next run at: 2026-11-28 08:43:06 CST)" executed successfully
+2026-11-28 02:43:07,005 - root - INFO - a/car_fleet?fleet=11
+2026-11-28 02:43:07,222 - aiogram.event - INFO - Update id=924769477 is handled. Duration 220 ms by bot id=9228971316
+2026-11-28 02:43:10,304 - root - INFO - a/car_input?k=minSub&id=11
+2026-11-28 02:43:10,424 - aiogram.event - INFO - Update id=924769478 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 02:43:13,121 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:13,337 - aiogram.event - INFO - Update id=924769479 is handled. Duration 354 ms by bot id=9228971316
+2026-11-28 02:43:15,134 - apscheduler.scheduler - INFO - Removed job c93f318753ec4f1a8384ebc6c9ed77b7
+2026-11-28 02:43:15,138 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:15 CST], next run at: 2026-11-28 08:43:15 CST)" (scheduled at 2026-11-28 08:43:15.120830+08:00)
+2026-11-28 02:43:15,233 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:15 CST], next run at: 2026-11-28 08:43:15 CST)" executed successfully
+2026-11-28 02:43:16,357 - root - INFO - a/car_input?k=minRead&id=11
+2026-11-28 02:43:16,472 - aiogram.event - INFO - Update id=924769480 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:43:19,088 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:19,287 - aiogram.event - INFO - Update id=924769481 is handled. Duration 324 ms by bot id=9228971316
+2026-11-28 02:43:21,095 - apscheduler.scheduler - INFO - Removed job 02e7a598aba54ab7a4e156f807176d29
+2026-11-28 02:43:21,095 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:21 CST], next run at: 2026-11-28 08:43:21 CST)" (scheduled at 2026-11-28 08:43:21.088839+08:00)
+2026-11-28 02:43:21,204 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:21 CST], next run at: 2026-11-28 08:43:21 CST)" executed successfully
+2026-11-28 02:43:21,810 - root - INFO - a/car_ch_state?fleet=11&state=0
+2026-11-28 02:43:21,958 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:22,075 - aiogram.event - INFO - Update id=924769482 is handled. Duration 269 ms by bot id=9228971316
+2026-11-28 02:43:23,479 - root - INFO - a/car_channel
+2026-11-28 02:43:23,606 - aiogram.event - INFO - Update id=924769483 is handled. Duration 137 ms by bot id=9228971316
+2026-11-28 02:43:23,970 - apscheduler.scheduler - INFO - Removed job 39c5eef348734cd9869593f82bc9412b
+2026-11-28 02:43:23,971 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:23 CST], next run at: 2026-11-28 08:43:23 CST)" (scheduled at 2026-11-28 08:43:23.957799+08:00)
+2026-11-28 02:43:24,061 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:23 CST], next run at: 2026-11-28 08:43:23 CST)" executed successfully
+2026-11-28 02:43:29,673 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:43:29,792 - aiogram.event - INFO - Update id=924769484 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:43:32,326 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:32,544 - aiogram.event - INFO - Update id=924769485 is handled. Duration 354 ms by bot id=9228971316
+2026-11-28 02:43:34,280 - root - INFO - a/car_fleet?fleet=12
+2026-11-28 02:43:34,338 - apscheduler.scheduler - INFO - Removed job 3bb3e3c946424a8f9fb2f30a09dbf486
+2026-11-28 02:43:34,339 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:34 CST], next run at: 2026-11-28 08:43:34 CST)" (scheduled at 2026-11-28 08:43:34.325352+08:00)
+2026-11-28 02:43:34,399 - aiogram.event - INFO - Update id=924769486 is handled. Duration 122 ms by bot id=9228971316
+2026-11-28 02:43:34,591 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:34 CST], next run at: 2026-11-28 08:43:34 CST)" executed successfully
+2026-11-28 02:43:36,398 - root - INFO - a/car_input?k=minSub&id=12
+2026-11-28 02:43:36,513 - aiogram.event - INFO - Update id=924769487 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 02:43:38,941 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:39,258 - aiogram.event - INFO - Update id=924769488 is handled. Duration 500 ms by bot id=9228971316
+2026-11-28 02:43:40,681 - root - INFO - a/car_input?k=minRead&id=12
+2026-11-28 02:43:40,817 - aiogram.event - INFO - Update id=924769489 is handled. Duration 140 ms by bot id=9228971316
+2026-11-28 02:43:40,944 - apscheduler.scheduler - INFO - Removed job 0c67163495d04fcdb772299dd8bf44d6
+2026-11-28 02:43:40,945 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:40 CST], next run at: 2026-11-28 08:43:40 CST)" (scheduled at 2026-11-28 08:43:40.941167+08:00)
+2026-11-28 02:43:41,040 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:40 CST], next run at: 2026-11-28 08:43:40 CST)" executed successfully
+2026-11-28 02:43:42,657 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:42,865 - aiogram.event - INFO - Update id=924769490 is handled. Duration 342 ms by bot id=9228971316
+2026-11-28 02:43:44,660 - apscheduler.scheduler - INFO - Removed job efbe4b9ec1794cd0aef093226dd9d3fa
+2026-11-28 02:43:44,660 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:44 CST], next run at: 2026-11-28 08:43:44 CST)" (scheduled at 2026-11-28 08:43:44.657115+08:00)
+2026-11-28 02:43:44,780 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:44 CST], next run at: 2026-11-28 08:43:44 CST)" executed successfully
+2026-11-28 02:43:45,556 - root - INFO - a/car_ch_state?fleet=12&state=0
+2026-11-28 02:43:45,695 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:45,806 - aiogram.event - INFO - Update id=924769491 is handled. Duration 258 ms by bot id=9228971316
+2026-11-28 02:43:47,114 - root - INFO - a/car_ch_state?fleet=12&state=1
+2026-11-28 02:43:47,248 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:47,360 - aiogram.event - INFO - Update id=924769492 is handled. Duration 259 ms by bot id=9228971316
+2026-11-28 02:43:47,710 - apscheduler.scheduler - INFO - Removed job 90f03ad0edd64e8faad1106a037d4d31
+2026-11-28 02:43:47,710 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:47 CST], next run at: 2026-11-28 08:43:47 CST)" (scheduled at 2026-11-28 08:43:47.695083+08:00)
+2026-11-28 02:43:47,806 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:47 CST], next run at: 2026-11-28 08:43:47 CST)" executed successfully
+2026-11-28 02:43:49,191 - root - INFO - a/car_ch_state?fleet=12&state=0
+2026-11-28 02:43:49,262 - apscheduler.scheduler - INFO - Removed job 2d4d2f8eb71e43fc89bccd88e7673151
+2026-11-28 02:43:49,263 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:49 CST], next run at: 2026-11-28 08:43:49 CST)" (scheduled at 2026-11-28 08:43:49.248326+08:00)
+2026-11-28 02:43:49,322 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:43:49,345 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:49 CST], next run at: 2026-11-28 08:43:49 CST)" executed successfully
+2026-11-28 02:43:49,434 - aiogram.event - INFO - Update id=924769493 is handled. Duration 250 ms by bot id=9228971316
+2026-11-28 02:43:50,880 - root - INFO - a/car_channel
+2026-11-28 02:43:51,001 - aiogram.event - INFO - Update id=924769494 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 02:43:51,323 - apscheduler.scheduler - INFO - Removed job 0346afc6e1374cd3ad568c04208c12f6
+2026-11-28 02:43:51,325 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:43:51 CST], next run at: 2026-11-28 08:43:51 CST)" (scheduled at 2026-11-28 08:43:51.321884+08:00)
+2026-11-28 02:43:51,426 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:43:51 CST], next run at: 2026-11-28 08:43:51 CST)" executed successfully
+2026-11-28 02:45:21,246 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:45:21,358 - aiogram.event - INFO - Update id=924769495 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:45:25,021 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:45:25,416 - aiogram.event - INFO - Update id=924769496 is handled. Duration 608 ms by bot id=9228971316
+2026-11-28 02:45:26,769 - root - INFO - a/car_fleet?fleet=13
+2026-11-28 02:45:26,896 - aiogram.event - INFO - Update id=924769497 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 02:45:27,023 - apscheduler.scheduler - INFO - Removed job ac43f6c5af1d4500ac309d6dfd3af784
+2026-11-28 02:45:27,023 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:45:27 CST], next run at: 2026-11-28 08:45:27 CST)" (scheduled at 2026-11-28 08:45:27.020342+08:00)
+2026-11-28 02:45:27,109 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:45:27 CST], next run at: 2026-11-28 08:45:27 CST)" executed successfully
+2026-11-28 02:45:31,888 - root - INFO - a/car_input?k=minSub&id=13
+2026-11-28 02:45:32,000 - aiogram.event - INFO - Update id=924769498 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 02:45:36,762 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:45:36,998 - aiogram.event - INFO - Update id=924769499 is handled. Duration 370 ms by bot id=9228971316
+2026-11-28 02:45:38,772 - apscheduler.scheduler - INFO - Removed job 5e103ebff5604686a697e7c591d0ce1d
+2026-11-28 02:45:38,773 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:45:38 CST], next run at: 2026-11-28 08:45:38 CST)" (scheduled at 2026-11-28 08:45:38.761938+08:00)
+2026-11-28 02:45:38,896 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:45:38 CST], next run at: 2026-11-28 08:45:38 CST)" executed successfully
+2026-11-28 02:45:40,361 - root - INFO - a/car_input?k=minRead&id=13
+2026-11-28 02:45:40,495 - aiogram.event - INFO - Update id=924769500 is handled. Duration 137 ms by bot id=9228971316
+2026-11-28 02:45:42,825 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:45:43,048 - aiogram.event - INFO - Update id=924769501 is handled. Duration 373 ms by bot id=9228971316
+2026-11-28 02:45:44,591 - root - INFO - a/car_ch_state?fleet=13&state=0
+2026-11-28 02:45:44,734 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:45:44,837 - apscheduler.scheduler - INFO - Removed job 4f3793e982ab45b3ba70d42f3279ba6f
+2026-11-28 02:45:44,837 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:45:44 CST], next run at: 2026-11-28 08:45:44 CST)" (scheduled at 2026-11-28 08:45:44.824728+08:00)
+2026-11-28 02:45:44,862 - aiogram.event - INFO - Update id=924769502 is handled. Duration 278 ms by bot id=9228971316
+2026-11-28 02:45:45,091 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:45:44 CST], next run at: 2026-11-28 08:45:44 CST)" executed successfully
+2026-11-28 02:45:45,843 - root - INFO - a/car_channel
+2026-11-28 02:45:45,965 - aiogram.event - INFO - Update id=924769503 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:45:46,737 - apscheduler.scheduler - INFO - Removed job 0b92e2f12fd24372a8ffa43a4fb2c26c
+2026-11-28 02:45:46,737 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:45:46 CST], next run at: 2026-11-28 08:45:46 CST)" (scheduled at 2026-11-28 08:45:46.733937+08:00)
+2026-11-28 02:45:46,844 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:45:46 CST], next run at: 2026-11-28 08:45:46 CST)" executed successfully
+2026-11-28 02:45:49,000 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:45:49,210 - aiogram.event - INFO - Update id=924769504 is handled. Duration 213 ms by bot id=9228971316
+2026-11-28 02:45:53,873 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:45:54,082 - aiogram.event - INFO - Update id=924769505 is handled. Duration 355 ms by bot id=9228971316
+2026-11-28 02:45:55,750 - root - INFO - a/car_fleet?fleet=14
+2026-11-28 02:45:55,865 - aiogram.event - INFO - Update id=924769506 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 02:45:55,879 - apscheduler.scheduler - INFO - Removed job e30770eaea2a4f5090fb1837c13d712b
+2026-11-28 02:45:55,880 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:45:55 CST], next run at: 2026-11-28 08:45:55 CST)" (scheduled at 2026-11-28 08:45:55.872753+08:00)
+2026-11-28 02:45:55,980 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:45:55 CST], next run at: 2026-11-28 08:45:55 CST)" executed successfully
+2026-11-28 02:45:56,550 - apscheduler.executors.default - INFO - Running job "convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 09:15:56 CST)" (scheduled at 2026-11-28 08:45:56.541237+08:00)
+2026-11-28 02:45:56,552 - root - INFO - Запуск рассылки
+2026-11-28 02:45:58,809 - root - INFO - a/car_input?k=minSub&id=14
+2026-11-28 02:45:58,918 - aiogram.event - INFO - Update id=924769507 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 02:46:00,536 - apscheduler.executors.default - INFO - Job "convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 09:15:56 CST)" executed successfully
+2026-11-28 02:46:01,709 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:01,954 - aiogram.event - INFO - Update id=924769508 is handled. Duration 376 ms by bot id=9228971316
+2026-11-28 02:46:03,711 - apscheduler.scheduler - INFO - Removed job 19632bfed4b24f3c91ef007991bbfcb6
+2026-11-28 02:46:03,712 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:03 CST], next run at: 2026-11-28 08:46:03 CST)" (scheduled at 2026-11-28 08:46:03.709144+08:00)
+2026-11-28 02:46:03,827 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:03 CST], next run at: 2026-11-28 08:46:03 CST)" executed successfully
+2026-11-28 02:46:04,564 - root - INFO - a/car_input?k=minRead&id=14
+2026-11-28 02:46:04,684 - aiogram.event - INFO - Update id=924769509 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 02:46:06,908 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:07,123 - aiogram.event - INFO - Update id=924769510 is handled. Duration 347 ms by bot id=9228971316
+2026-11-28 02:46:08,921 - apscheduler.scheduler - INFO - Removed job a973ef35ccb740eb8a4b51e983611bc5
+2026-11-28 02:46:08,921 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:08 CST], next run at: 2026-11-28 08:46:08 CST)" (scheduled at 2026-11-28 08:46:08.907415+08:00)
+2026-11-28 02:46:09,025 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:08 CST], next run at: 2026-11-28 08:46:08 CST)" executed successfully
+2026-11-28 02:46:11,301 - root - INFO - a/car_ch_state?fleet=14&state=0
+2026-11-28 02:46:11,427 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:11,544 - aiogram.event - INFO - Update id=924769511 is handled. Duration 245 ms by bot id=9228971316
+2026-11-28 02:46:12,533 - root - INFO - a/car_channel
+2026-11-28 02:46:12,662 - aiogram.event - INFO - Update id=924769512 is handled. Duration 138 ms by bot id=9228971316
+2026-11-28 02:46:13,443 - apscheduler.scheduler - INFO - Removed job 346759e89f2c4dea8cd749942183b4ce
+2026-11-28 02:46:13,443 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:13 CST], next run at: 2026-11-28 08:46:13 CST)" (scheduled at 2026-11-28 08:46:13.427047+08:00)
+2026-11-28 02:46:13,596 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:13 CST], next run at: 2026-11-28 08:46:13 CST)" executed successfully
+2026-11-28 02:46:18,362 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:46:18,484 - aiogram.event - INFO - Update id=924769513 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:46:21,445 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:21,719 - aiogram.event - INFO - Update id=924769514 is handled. Duration 483 ms by bot id=9228971316
+2026-11-28 02:46:23,170 - root - INFO - a/car_fleet?fleet=15
+2026-11-28 02:46:23,303 - aiogram.event - INFO - Update id=924769515 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 02:46:23,450 - apscheduler.scheduler - INFO - Removed job 1316f987e29b402789699ee51558d35c
+2026-11-28 02:46:23,450 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:23 CST], next run at: 2026-11-28 08:46:23 CST)" (scheduled at 2026-11-28 08:46:23.444920+08:00)
+2026-11-28 02:46:23,628 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:23 CST], next run at: 2026-11-28 08:46:23 CST)" executed successfully
+2026-11-28 02:46:24,867 - root - INFO - a/car_input?k=minSub&id=15
+2026-11-28 02:46:25,002 - aiogram.event - INFO - Update id=924769516 is handled. Duration 146 ms by bot id=9228971316
+2026-11-28 02:46:30,013 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:30,247 - aiogram.event - INFO - Update id=924769517 is handled. Duration 430 ms by bot id=9228971316
+2026-11-28 02:46:32,022 - apscheduler.scheduler - INFO - Removed job ef1deb56a6414d4aba4eb6a087dcdca3
+2026-11-28 02:46:32,022 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:32 CST], next run at: 2026-11-28 08:46:32 CST)" (scheduled at 2026-11-28 08:46:32.013194+08:00)
+2026-11-28 02:46:32,115 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:32 CST], next run at: 2026-11-28 08:46:32 CST)" executed successfully
+2026-11-28 02:46:32,118 - root - INFO - a/car_input?k=minRead&id=15
+2026-11-28 02:46:32,236 - aiogram.event - INFO - Update id=924769518 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 02:46:34,670 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:34,983 - aiogram.event - INFO - Update id=924769519 is handled. Duration 589 ms by bot id=9228971316
+2026-11-28 02:46:36,353 - root - INFO - a/car_ch_state?fleet=15&state=0
+2026-11-28 02:46:36,483 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:36,605 - aiogram.event - INFO - Update id=924769520 is handled. Duration 262 ms by bot id=9228971316
+2026-11-28 02:46:36,682 - apscheduler.scheduler - INFO - Removed job 667379251f9447e99b4ea054862f58f5
+2026-11-28 02:46:36,682 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:36 CST], next run at: 2026-11-28 08:46:36 CST)" (scheduled at 2026-11-28 08:46:36.670274+08:00)
+2026-11-28 02:46:36,764 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:36 CST], next run at: 2026-11-28 08:46:36 CST)" executed successfully
+2026-11-28 02:46:37,795 - root - INFO - a/car_channel
+2026-11-28 02:46:37,906 - aiogram.event - INFO - Update id=924769521 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:46:38,491 - apscheduler.scheduler - INFO - Removed job 0f20eb7dfacb47cdb1cecca31294a31a
+2026-11-28 02:46:38,491 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:38 CST], next run at: 2026-11-28 08:46:38 CST)" (scheduled at 2026-11-28 08:46:38.483170+08:00)
+2026-11-28 02:46:38,604 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:38 CST], next run at: 2026-11-28 08:46:38 CST)" executed successfully
+2026-11-28 02:46:43,788 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:46:43,908 - aiogram.event - INFO - Update id=924769522 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 02:46:46,439 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:46,642 - aiogram.event - INFO - Update id=924769523 is handled. Duration 337 ms by bot id=9228971316
+2026-11-28 02:46:47,907 - root - INFO - a/car_fleet?fleet=16
+2026-11-28 02:46:48,034 - aiogram.event - INFO - Update id=924769524 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 02:46:48,452 - apscheduler.scheduler - INFO - Removed job 3bedff03c22b4d99b31f698b8da52d6f
+2026-11-28 02:46:48,452 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:48 CST], next run at: 2026-11-28 08:46:48 CST)" (scheduled at 2026-11-28 08:46:48.438878+08:00)
+2026-11-28 02:46:48,561 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:48 CST], next run at: 2026-11-28 08:46:48 CST)" executed successfully
+2026-11-28 02:46:49,256 - root - INFO - a/car_input?k=minSub&id=16
+2026-11-28 02:46:49,385 - aiogram.event - INFO - Update id=924769525 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 02:46:51,742 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:51,956 - aiogram.event - INFO - Update id=924769526 is handled. Duration 340 ms by bot id=9228971316
+2026-11-28 02:46:53,464 - root - INFO - a/car_input?k=minRead&id=16
+2026-11-28 02:46:53,583 - aiogram.event - INFO - Update id=924769527 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:46:53,744 - apscheduler.scheduler - INFO - Removed job 180d5e618bfc4883850673d0d2499367
+2026-11-28 02:46:53,744 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:53 CST], next run at: 2026-11-28 08:46:53 CST)" (scheduled at 2026-11-28 08:46:53.742820+08:00)
+2026-11-28 02:46:53,833 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:53 CST], next run at: 2026-11-28 08:46:53 CST)" executed successfully
+2026-11-28 02:46:56,504 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:56,703 - aiogram.event - INFO - Update id=924769528 is handled. Duration 344 ms by bot id=9228971316
+2026-11-28 02:46:58,517 - apscheduler.scheduler - INFO - Removed job fe3afd7bb559440b9fea7cdca760f84a
+2026-11-28 02:46:58,519 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:46:58 CST], next run at: 2026-11-28 08:46:58 CST)" (scheduled at 2026-11-28 08:46:58.504264+08:00)
+2026-11-28 02:46:58,711 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:46:58 CST], next run at: 2026-11-28 08:46:58 CST)" executed successfully
+2026-11-28 02:46:59,266 - root - INFO - a/car_ch_state?fleet=16&state=0
+2026-11-28 02:46:59,388 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:46:59,504 - aiogram.event - INFO - Update id=924769529 is handled. Duration 245 ms by bot id=9228971316
+2026-11-28 02:47:01,392 - apscheduler.scheduler - INFO - Removed job 777459d86e534d87a4b9da31645e4ff9
+2026-11-28 02:47:01,392 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:47:01 CST], next run at: 2026-11-28 08:47:01 CST)" (scheduled at 2026-11-28 08:47:01.388714+08:00)
+2026-11-28 02:47:01,503 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:47:01 CST], next run at: 2026-11-28 08:47:01 CST)" executed successfully
+2026-11-28 02:47:03,010 - root - INFO - a/car_channel
+2026-11-28 02:47:03,143 - aiogram.event - INFO - Update id=924769530 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:47:25,900 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:47:26,022 - aiogram.event - INFO - Update id=924769531 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:47:36,108 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:47:36,390 - aiogram.event - INFO - Update id=924769532 is handled. Duration 433 ms by bot id=9228971316
+2026-11-28 02:47:37,846 - root - INFO - a/car_fleet?fleet=17
+2026-11-28 02:47:37,972 - aiogram.event - INFO - Update id=924769533 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 02:47:38,112 - apscheduler.scheduler - INFO - Removed job 4a3a3fdbd91b4066af6f26c225f8ebc2
+2026-11-28 02:47:38,113 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:47:38 CST], next run at: 2026-11-28 08:47:38 CST)" (scheduled at 2026-11-28 08:47:38.107809+08:00)
+2026-11-28 02:47:38,198 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:47:38 CST], next run at: 2026-11-28 08:47:38 CST)" executed successfully
+2026-11-28 02:47:40,396 - root - INFO - a/car_input?k=minSub&id=17
+2026-11-28 02:47:40,509 - aiogram.event - INFO - Update id=924769534 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:47:46,267 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:47:46,478 - aiogram.event - INFO - Update id=924769535 is handled. Duration 346 ms by bot id=9228971316
+2026-11-28 02:47:48,280 - apscheduler.scheduler - INFO - Removed job bc21d7bcf9c84f1e8236eb1e4bf9bf53
+2026-11-28 02:47:48,281 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:47:48 CST], next run at: 2026-11-28 08:47:48 CST)" (scheduled at 2026-11-28 08:47:48.266639+08:00)
+2026-11-28 02:47:48,411 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:47:48 CST], next run at: 2026-11-28 08:47:48 CST)" executed successfully
+2026-11-28 02:47:49,465 - root - INFO - a/car_input?k=minRead&id=17
+2026-11-28 02:47:49,581 - aiogram.event - INFO - Update id=924769536 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:47:55,055 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:47:55,266 - aiogram.event - INFO - Update id=924769537 is handled. Duration 344 ms by bot id=9228971316
+2026-11-28 02:47:57,068 - apscheduler.scheduler - INFO - Removed job 6e96f00b94df48e7808abfa26050c915
+2026-11-28 02:47:57,068 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:47:57 CST], next run at: 2026-11-28 08:47:57 CST)" (scheduled at 2026-11-28 08:47:57.054917+08:00)
+2026-11-28 02:47:57,175 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:47:57 CST], next run at: 2026-11-28 08:47:57 CST)" executed successfully
+2026-11-28 02:47:59,229 - root - INFO - a/car_ch_state?fleet=17&state=0
+2026-11-28 02:47:59,358 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:47:59,480 - aiogram.event - INFO - Update id=924769538 is handled. Duration 256 ms by bot id=9228971316
+2026-11-28 02:48:01,163 - root - INFO - a/car_channel
+2026-11-28 02:48:01,280 - aiogram.event - INFO - Update id=924769539 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:48:01,365 - apscheduler.scheduler - INFO - Removed job 9d21e19085324cdaabdfe2a54427f38c
+2026-11-28 02:48:01,365 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:48:01 CST], next run at: 2026-11-28 08:48:01 CST)" (scheduled at 2026-11-28 08:48:01.358727+08:00)
+2026-11-28 02:48:01,451 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:48:01 CST], next run at: 2026-11-28 08:48:01 CST)" executed successfully
+2026-11-28 02:48:08,360 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:48:08,644 - aiogram.event - INFO - Update id=924769540 is handled. Duration 291 ms by bot id=9228971316
+2026-11-28 02:48:11,595 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:48:11,818 - aiogram.event - INFO - Update id=924769541 is handled. Duration 353 ms by bot id=9228971316
+2026-11-28 02:48:13,611 - apscheduler.scheduler - INFO - Removed job f005157c5ada4583b5468bb8b9245a99
+2026-11-28 02:48:13,612 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:48:13 CST], next run at: 2026-11-28 08:48:13 CST)" (scheduled at 2026-11-28 08:48:13.594772+08:00)
+2026-11-28 02:48:13,715 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:48:13 CST], next run at: 2026-11-28 08:48:13 CST)" executed successfully
+2026-11-28 02:48:13,752 - root - INFO - a/car_fleet?fleet=18
+2026-11-28 02:48:13,864 - aiogram.event - INFO - Update id=924769542 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:48:15,201 - root - INFO - a/car_input?k=minSub&id=18
+2026-11-28 02:48:15,320 - aiogram.event - INFO - Update id=924769543 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:48:20,161 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:48:20,378 - aiogram.event - INFO - Update id=924769544 is handled. Duration 361 ms by bot id=9228971316
+2026-11-28 02:48:21,804 - root - INFO - a/car_input?k=minRead&id=18
+2026-11-28 02:48:21,916 - aiogram.event - INFO - Update id=924769545 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:48:22,162 - apscheduler.scheduler - INFO - Removed job 4164fd27073b443e8b5492cb7011418d
+2026-11-28 02:48:22,162 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:48:22 CST], next run at: 2026-11-28 08:48:22 CST)" (scheduled at 2026-11-28 08:48:22.161151+08:00)
+2026-11-28 02:48:22,250 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:48:22 CST], next run at: 2026-11-28 08:48:22 CST)" executed successfully
+2026-11-28 02:48:25,465 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:48:25,681 - aiogram.event - INFO - Update id=924769546 is handled. Duration 341 ms by bot id=9228971316
+2026-11-28 02:48:27,472 - apscheduler.scheduler - INFO - Removed job 073622dac2ca4196a15124858650a62b
+2026-11-28 02:48:27,472 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:48:27 CST], next run at: 2026-11-28 08:48:27 CST)" (scheduled at 2026-11-28 08:48:27.465587+08:00)
+2026-11-28 02:48:27,573 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:48:27 CST], next run at: 2026-11-28 08:48:27 CST)" executed successfully
+2026-11-28 02:48:28,052 - root - INFO - a/car_ch_state?fleet=18&state=0
+2026-11-28 02:48:28,181 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:48:28,313 - aiogram.event - INFO - Update id=924769547 is handled. Duration 272 ms by bot id=9228971316
+2026-11-28 02:48:29,486 - root - INFO - a/car_channel
+2026-11-28 02:48:29,621 - aiogram.event - INFO - Update id=924769548 is handled. Duration 141 ms by bot id=9228971316
+2026-11-28 02:48:30,186 - apscheduler.scheduler - INFO - Removed job 3e9d6d449afe45f1aa1c3e9f15aeeb0e
+2026-11-28 02:48:30,187 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:48:30 CST], next run at: 2026-11-28 08:48:30 CST)" (scheduled at 2026-11-28 08:48:30.180706+08:00)
+2026-11-28 02:48:30,294 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:48:30 CST], next run at: 2026-11-28 08:48:30 CST)" executed successfully
+2026-11-28 02:49:33,075 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:49:33,190 - aiogram.event - INFO - Update id=924769549 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:49:36,154 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:49:36,518 - aiogram.event - INFO - Update id=924769550 is handled. Duration 519 ms by bot id=9228971316
+2026-11-28 02:49:37,718 - root - INFO - a/car_fleet?fleet=19
+2026-11-28 02:49:37,874 - aiogram.event - INFO - Update id=924769551 is handled. Duration 165 ms by bot id=9228971316
+2026-11-28 02:49:38,155 - apscheduler.scheduler - INFO - Removed job 67333b6e625848319cb1544b68d60011
+2026-11-28 02:49:38,155 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:49:38 CST], next run at: 2026-11-28 08:49:38 CST)" (scheduled at 2026-11-28 08:49:38.153846+08:00)
+2026-11-28 02:49:38,254 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:49:38 CST], next run at: 2026-11-28 08:49:38 CST)" executed successfully
+2026-11-28 02:49:39,247 - root - INFO - a/car_input?k=minSub&id=19
+2026-11-28 02:49:39,380 - aiogram.event - INFO - Update id=924769552 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:49:43,471 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:49:43,680 - aiogram.event - INFO - Update id=924769553 is handled. Duration 420 ms by bot id=9228971316
+2026-11-28 02:49:45,173 - root - INFO - a/car_input?k=minRead&id=19
+2026-11-28 02:49:45,300 - aiogram.event - INFO - Update id=924769554 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 02:49:45,487 - apscheduler.scheduler - INFO - Removed job 35c48817529f4a5687f11bb16102daea
+2026-11-28 02:49:45,488 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:49:45 CST], next run at: 2026-11-28 08:49:45 CST)" (scheduled at 2026-11-28 08:49:45.470899+08:00)
+2026-11-28 02:49:45,583 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:49:45 CST], next run at: 2026-11-28 08:49:45 CST)" executed successfully
+2026-11-28 02:49:48,540 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:49:48,750 - aiogram.event - INFO - Update id=924769555 is handled. Duration 338 ms by bot id=9228971316
+2026-11-28 02:49:50,274 - root - INFO - a/car_ch_state?fleet=19&state=0
+2026-11-28 02:49:50,399 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:49:50,527 - aiogram.event - INFO - Update id=924769556 is handled. Duration 260 ms by bot id=9228971316
+2026-11-28 02:49:50,550 - apscheduler.scheduler - INFO - Removed job f92c2aadeafe4ba2835dea88de841bd3
+2026-11-28 02:49:50,550 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:49:50 CST], next run at: 2026-11-28 08:49:50 CST)" (scheduled at 2026-11-28 08:49:50.539965+08:00)
+2026-11-28 02:49:50,651 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:49:50 CST], next run at: 2026-11-28 08:49:50 CST)" executed successfully
+2026-11-28 02:49:51,785 - root - INFO - a/car_channel
+2026-11-28 02:49:51,909 - aiogram.event - INFO - Update id=924769557 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 02:49:52,414 - apscheduler.scheduler - INFO - Removed job 5c57ed8219e344d58c7b781b78a42521
+2026-11-28 02:49:52,414 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:49:52 CST], next run at: 2026-11-28 08:49:52 CST)" (scheduled at 2026-11-28 08:49:52.399724+08:00)
+2026-11-28 02:49:52,514 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:49:52 CST], next run at: 2026-11-28 08:49:52 CST)" executed successfully
+2026-11-28 02:50:00,724 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:50:00,999 - aiogram.event - INFO - Update id=924769558 is handled. Duration 280 ms by bot id=9228971316
+2026-11-28 02:50:04,385 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:04,595 - aiogram.event - INFO - Update id=924769559 is handled. Duration 360 ms by bot id=9228971316
+2026-11-28 02:50:06,180 - root - INFO - a/car_fleet?fleet=20
+2026-11-28 02:50:06,294 - aiogram.event - INFO - Update id=924769560 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:50:06,391 - apscheduler.scheduler - INFO - Removed job 02fff70c879f48dca54bc41535953eec
+2026-11-28 02:50:06,392 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:06 CST], next run at: 2026-11-28 08:50:06 CST)" (scheduled at 2026-11-28 08:50:06.384929+08:00)
+2026-11-28 02:50:06,491 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:06 CST], next run at: 2026-11-28 08:50:06 CST)" executed successfully
+2026-11-28 02:50:07,869 - root - INFO - a/car_input?k=minSub&id=20
+2026-11-28 02:50:07,979 - aiogram.event - INFO - Update id=924769561 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:50:11,877 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:12,116 - aiogram.event - INFO - Update id=924769562 is handled. Duration 383 ms by bot id=9228971316
+2026-11-28 02:50:13,471 - root - INFO - a/car_input?k=minRead&id=20
+2026-11-28 02:50:13,585 - aiogram.event - INFO - Update id=924769563 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:50:13,880 - apscheduler.scheduler - INFO - Removed job 6f5ce7d6afc84abc8c1a99d8ce9bcfe0
+2026-11-28 02:50:13,880 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:13 CST], next run at: 2026-11-28 08:50:13 CST)" (scheduled at 2026-11-28 08:50:13.877063+08:00)
+2026-11-28 02:50:13,965 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:13 CST], next run at: 2026-11-28 08:50:13 CST)" executed successfully
+2026-11-28 02:50:16,698 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:16,923 - aiogram.event - INFO - Update id=924769564 is handled. Duration 361 ms by bot id=9228971316
+2026-11-28 02:50:18,276 - root - INFO - a/car_ch_state?fleet=20&state=0
+2026-11-28 02:50:18,401 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:18,518 - aiogram.event - INFO - Update id=924769565 is handled. Duration 248 ms by bot id=9228971316
+2026-11-28 02:50:18,707 - apscheduler.scheduler - INFO - Removed job 4b31d0358b6c4a7b8add2927a9b33911
+2026-11-28 02:50:18,708 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:18 CST], next run at: 2026-11-28 08:50:18 CST)" (scheduled at 2026-11-28 08:50:18.697893+08:00)
+2026-11-28 02:50:18,814 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:18 CST], next run at: 2026-11-28 08:50:18 CST)" executed successfully
+2026-11-28 02:50:19,405 - root - INFO - a/car_channel
+2026-11-28 02:50:19,540 - aiogram.event - INFO - Update id=924769566 is handled. Duration 137 ms by bot id=9228971316
+2026-11-28 02:50:20,406 - apscheduler.scheduler - INFO - Removed job 03ef0094e061462eab701166d1d2ba66
+2026-11-28 02:50:20,409 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:20 CST], next run at: 2026-11-28 08:50:20 CST)" (scheduled at 2026-11-28 08:50:20.401252+08:00)
+2026-11-28 02:50:20,526 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:20 CST], next run at: 2026-11-28 08:50:20 CST)" executed successfully
+2026-11-28 02:50:25,602 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:50:25,713 - aiogram.event - INFO - Update id=924769567 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 02:50:28,913 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:29,144 - aiogram.event - INFO - Update id=924769568 is handled. Duration 381 ms by bot id=9228971316
+2026-11-28 02:50:30,924 - apscheduler.scheduler - INFO - Removed job 1f255dc386ff4c1c8c2705b45a6bc4f0
+2026-11-28 02:50:30,924 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:30 CST], next run at: 2026-11-28 08:50:30 CST)" (scheduled at 2026-11-28 08:50:30.913190+08:00)
+2026-11-28 02:50:31,067 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:30 CST], next run at: 2026-11-28 08:50:30 CST)" executed successfully
+2026-11-28 02:50:32,339 - root - INFO - a/car_channel?page=20
+2026-11-28 02:50:32,461 - aiogram.event - INFO - Update id=924769569 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 02:50:38,707 - root - INFO - a/car_fleet?fleet=21
+2026-11-28 02:50:38,835 - aiogram.event - INFO - Update id=924769570 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 02:50:40,871 - root - INFO - a/car_input?k=minSub&id=21
+2026-11-28 02:50:40,991 - aiogram.event - INFO - Update id=924769571 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 02:50:45,213 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:45,631 - aiogram.event - INFO - Update id=924769572 is handled. Duration 759 ms by bot id=9228971316
+2026-11-28 02:50:47,224 - apscheduler.scheduler - INFO - Removed job 35e738ba552140979616ba465eef11e1
+2026-11-28 02:50:47,224 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:47 CST], next run at: 2026-11-28 08:50:47 CST)" (scheduled at 2026-11-28 08:50:47.212853+08:00)
+2026-11-28 02:50:47,400 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:47 CST], next run at: 2026-11-28 08:50:47 CST)" executed successfully
+2026-11-28 02:50:48,357 - root - INFO - a/car_input?k=minRead&id=21
+2026-11-28 02:50:48,476 - aiogram.event - INFO - Update id=924769573 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:50:52,126 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:52,351 - aiogram.event - INFO - Update id=924769574 is handled. Duration 360 ms by bot id=9228971316
+2026-11-28 02:50:54,139 - apscheduler.scheduler - INFO - Removed job 1a87524f54bd4ba5970069fcd1db2053
+2026-11-28 02:50:54,139 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:54 CST], next run at: 2026-11-28 08:50:54 CST)" (scheduled at 2026-11-28 08:50:54.126425+08:00)
+2026-11-28 02:50:54,203 - root - INFO - a/car_ch_state?fleet=21&state=0
+2026-11-28 02:50:54,233 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:54 CST], next run at: 2026-11-28 08:50:54 CST)" executed successfully
+2026-11-28 02:50:54,492 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:50:54,607 - aiogram.event - INFO - Update id=924769575 is handled. Duration 410 ms by bot id=9228971316
+2026-11-28 02:50:55,575 - root - INFO - a/car_channel
+2026-11-28 02:50:55,699 - aiogram.event - INFO - Update id=924769576 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:50:56,497 - apscheduler.scheduler - INFO - Removed job 89d6561604ae4529a0400d0ad50d044c
+2026-11-28 02:50:56,499 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:50:56 CST], next run at: 2026-11-28 08:50:56 CST)" (scheduled at 2026-11-28 08:50:56.491897+08:00)
+2026-11-28 02:50:56,664 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:50:56 CST], next run at: 2026-11-28 08:50:56 CST)" executed successfully
+2026-11-28 02:50:58,038 - root - INFO - a/car_channel?page=20
+2026-11-28 02:50:58,158 - aiogram.event - INFO - Update id=924769577 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:51:09,712 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:51:09,887 - aiogram.event - INFO - Update id=924769578 is handled. Duration 179 ms by bot id=9228971316
+2026-11-28 02:51:13,058 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:51:13,426 - aiogram.event - INFO - Update id=924769579 is handled. Duration 523 ms by bot id=9228971316
+2026-11-28 02:51:14,778 - root - INFO - a/car_channel?page=20
+2026-11-28 02:51:14,916 - aiogram.event - INFO - Update id=924769580 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 02:51:15,069 - apscheduler.scheduler - INFO - Removed job 5099fd78524f44e6a75a1fced29a6af1
+2026-11-28 02:51:15,070 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:51:15 CST], next run at: 2026-11-28 08:51:15 CST)" (scheduled at 2026-11-28 08:51:15.058235+08:00)
+2026-11-28 02:51:15,163 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:51:15 CST], next run at: 2026-11-28 08:51:15 CST)" executed successfully
+2026-11-28 02:51:16,322 - root - INFO - a/car_fleet?fleet=22
+2026-11-28 02:51:16,435 - aiogram.event - INFO - Update id=924769581 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:51:17,627 - root - INFO - a/car_input?k=minSub&id=22
+2026-11-28 02:51:17,797 - aiogram.event - INFO - Update id=924769582 is handled. Duration 173 ms by bot id=9228971316
+2026-11-28 02:51:21,472 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:51:21,679 - aiogram.event - INFO - Update id=924769583 is handled. Duration 352 ms by bot id=9228971316
+2026-11-28 02:51:23,011 - root - INFO - a/car_input?k=minRead&id=22
+2026-11-28 02:51:23,137 - aiogram.event - INFO - Update id=924769584 is handled. Duration 141 ms by bot id=9228971316
+2026-11-28 02:51:23,489 - apscheduler.scheduler - INFO - Removed job 2c016d1d5efa4b748a1b34502388ef2b
+2026-11-28 02:51:23,491 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:51:23 CST], next run at: 2026-11-28 08:51:23 CST)" (scheduled at 2026-11-28 08:51:23.472163+08:00)
+2026-11-28 02:51:23,589 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:51:23 CST], next run at: 2026-11-28 08:51:23 CST)" executed successfully
+2026-11-28 02:51:25,840 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:51:26,054 - aiogram.event - INFO - Update id=924769585 is handled. Duration 343 ms by bot id=9228971316
+2026-11-28 02:51:27,548 - root - INFO - a/car_ch_state?fleet=22&state=0
+2026-11-28 02:51:27,676 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:51:27,789 - aiogram.event - INFO - Update id=924769586 is handled. Duration 244 ms by bot id=9228971316
+2026-11-28 02:51:27,840 - apscheduler.scheduler - INFO - Removed job 604d846c32c7431ca7f32e89625bb9a3
+2026-11-28 02:51:27,840 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:51:27 CST], next run at: 2026-11-28 08:51:27 CST)" (scheduled at 2026-11-28 08:51:27.839562+08:00)
+2026-11-28 02:51:27,938 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:51:27 CST], next run at: 2026-11-28 08:51:27 CST)" executed successfully
+2026-11-28 02:51:28,947 - root - INFO - a/car_channel
+2026-11-28 02:51:29,079 - aiogram.event - INFO - Update id=924769587 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:51:29,681 - apscheduler.scheduler - INFO - Removed job b0e7eb42fb1b48dcb659a8e211d77f32
+2026-11-28 02:51:29,681 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:51:29 CST], next run at: 2026-11-28 08:51:29 CST)" (scheduled at 2026-11-28 08:51:29.676703+08:00)
+2026-11-28 02:51:29,786 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:51:29 CST], next run at: 2026-11-28 08:51:29 CST)" executed successfully
+2026-11-28 02:51:32,993 - root - INFO - a/car_channel?page=20
+2026-11-28 02:51:33,158 - aiogram.event - INFO - Update id=924769588 is handled. Duration 169 ms by bot id=9228971316
+2026-11-28 02:51:40,316 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:51:40,430 - aiogram.event - INFO - Update id=924769589 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:51:46,661 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:51:46,877 - aiogram.event - INFO - Update id=924769590 is handled. Duration 352 ms by bot id=9228971316
+2026-11-28 02:51:48,218 - root - INFO - a/car_channel?page=20
+2026-11-28 02:51:48,375 - aiogram.event - INFO - Update id=924769591 is handled. Duration 161 ms by bot id=9228971316
+2026-11-28 02:51:48,662 - apscheduler.scheduler - INFO - Removed job 8ab0dc13d1834efd92433c45264ff835
+2026-11-28 02:51:48,663 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:51:48 CST], next run at: 2026-11-28 08:51:48 CST)" (scheduled at 2026-11-28 08:51:48.661597+08:00)
+2026-11-28 02:51:48,751 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:51:48 CST], next run at: 2026-11-28 08:51:48 CST)" executed successfully
+2026-11-28 02:51:50,308 - root - INFO - a/car_fleet?fleet=23
+2026-11-28 02:51:50,517 - aiogram.event - INFO - Update id=924769592 is handled. Duration 215 ms by bot id=9228971316
+2026-11-28 02:51:51,789 - root - INFO - a/car_input?k=minSub&id=23
+2026-11-28 02:51:51,942 - aiogram.event - INFO - Update id=924769593 is handled. Duration 160 ms by bot id=9228971316
+2026-11-28 02:51:55,661 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:51:55,864 - aiogram.event - INFO - Update id=924769594 is handled. Duration 361 ms by bot id=9228971316
+2026-11-28 02:51:57,079 - root - INFO - a/car_input?k=minRead&id=23
+2026-11-28 02:51:57,232 - aiogram.event - INFO - Update id=924769595 is handled. Duration 164 ms by bot id=9228971316
+2026-11-28 02:51:57,665 - apscheduler.scheduler - INFO - Removed job c3c5a341fe5f4399a16ba131b779f8d5
+2026-11-28 02:51:57,666 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:51:57 CST], next run at: 2026-11-28 08:51:57 CST)" (scheduled at 2026-11-28 08:51:57.661423+08:00)
+2026-11-28 02:51:57,880 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:51:57 CST], next run at: 2026-11-28 08:51:57 CST)" executed successfully
+2026-11-28 02:52:01,349 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:52:01,577 - aiogram.event - INFO - Update id=924769596 is handled. Duration 351 ms by bot id=9228971316
+2026-11-28 02:52:03,351 - apscheduler.scheduler - INFO - Removed job 00ede4e6b41e43feb38e82f1a6b2efc3
+2026-11-28 02:52:03,351 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:52:03 CST], next run at: 2026-11-28 08:52:03 CST)" (scheduled at 2026-11-28 08:52:03.349078+08:00)
+2026-11-28 02:52:03,386 - root - INFO - a/car_ch_state?fleet=23&state=0
+2026-11-28 02:52:03,463 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:52:03 CST], next run at: 2026-11-28 08:52:03 CST)" executed successfully
+2026-11-28 02:52:03,515 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:52:03,627 - aiogram.event - INFO - Update id=924769597 is handled. Duration 243 ms by bot id=9228971316
+2026-11-28 02:52:04,867 - root - INFO - a/car_channel
+2026-11-28 02:52:04,993 - aiogram.event - INFO - Update id=924769598 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 02:52:05,519 - apscheduler.scheduler - INFO - Removed job 36901ebede04478a82f149b5c4943c38
+2026-11-28 02:52:05,519 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:52:05 CST], next run at: 2026-11-28 08:52:05 CST)" (scheduled at 2026-11-28 08:52:05.515329+08:00)
+2026-11-28 02:52:05,611 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:52:05 CST], next run at: 2026-11-28 08:52:05 CST)" executed successfully
+2026-11-28 02:52:06,847 - root - INFO - a/car_channel?page=20
+2026-11-28 02:52:06,980 - aiogram.event - INFO - Update id=924769599 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 02:52:10,762 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:52:10,876 - aiogram.event - INFO - Update id=924769600 is handled. Duration 122 ms by bot id=9228971316
+2026-11-28 02:52:14,018 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:52:14,246 - aiogram.event - INFO - Update id=924769601 is handled. Duration 365 ms by bot id=9228971316
+2026-11-28 02:52:15,365 - root - INFO - a/car_channel?page=20
+2026-11-28 02:52:15,482 - aiogram.event - INFO - Update id=924769602 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:52:16,033 - apscheduler.scheduler - INFO - Removed job 8ff507ee53d24ec7bf5f677034d4db6a
+2026-11-28 02:52:16,033 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:52:16 CST], next run at: 2026-11-28 08:52:16 CST)" (scheduled at 2026-11-28 08:52:16.018100+08:00)
+2026-11-28 02:52:16,117 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:52:16 CST], next run at: 2026-11-28 08:52:16 CST)" executed successfully
+2026-11-28 02:52:16,283 - root - INFO - a/car_fleet?fleet=24
+2026-11-28 02:52:16,422 - aiogram.event - INFO - Update id=924769603 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 02:52:17,883 - root - INFO - a/car_input?k=minSub&id=24
+2026-11-28 02:52:17,986 - aiogram.event - INFO - Update id=924769604 is handled. Duration 107 ms by bot id=9228971316
+2026-11-28 02:52:23,411 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:52:23,636 - aiogram.event - INFO - Update id=924769605 is handled. Duration 355 ms by bot id=9228971316
+2026-11-28 02:52:25,425 - apscheduler.scheduler - INFO - Removed job 5c5ff375d058496a9338e1ee44993e72
+2026-11-28 02:52:25,426 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:52:25 CST], next run at: 2026-11-28 08:52:25 CST)" (scheduled at 2026-11-28 08:52:25.411290+08:00)
+2026-11-28 02:52:25,518 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:52:25 CST], next run at: 2026-11-28 08:52:25 CST)" executed successfully
+2026-11-28 02:52:27,015 - root - INFO - a/car_input?k=minRead&id=24
+2026-11-28 02:52:27,140 - aiogram.event - INFO - Update id=924769606 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 02:52:30,338 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:52:30,560 - aiogram.event - INFO - Update id=924769607 is handled. Duration 373 ms by bot id=9228971316
+2026-11-28 02:52:32,079 - root - INFO - a/car_ch_state?fleet=24&state=0
+2026-11-28 02:52:32,208 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:52:32,340 - apscheduler.scheduler - INFO - Removed job 954ba46f3cdc403bb4b2e92b7ec26a33
+2026-11-28 02:52:32,340 - aiogram.event - INFO - Update id=924769608 is handled. Duration 268 ms by bot id=9228971316
+2026-11-28 02:52:32,340 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:52:32 CST], next run at: 2026-11-28 08:52:32 CST)" (scheduled at 2026-11-28 08:52:32.338748+08:00)
+2026-11-28 02:52:32,424 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:52:32 CST], next run at: 2026-11-28 08:52:32 CST)" executed successfully
+2026-11-28 02:52:33,299 - root - INFO - a/car_channel
+2026-11-28 02:52:33,431 - aiogram.event - INFO - Update id=924769609 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:52:34,216 - apscheduler.scheduler - INFO - Removed job c4b6b44665c049cdaf3fbd36d813cf1d
+2026-11-28 02:52:34,217 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:52:34 CST], next run at: 2026-11-28 08:52:34 CST)" (scheduled at 2026-11-28 08:52:34.207910+08:00)
+2026-11-28 02:52:34,344 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:52:34 CST], next run at: 2026-11-28 08:52:34 CST)" executed successfully
+2026-11-28 02:52:36,288 - root - INFO - a/car_channel?page=20
+2026-11-28 02:52:36,437 - aiogram.event - INFO - Update id=924769610 is handled. Duration 154 ms by bot id=9228971316
+2026-11-28 02:52:39,054 - root - INFO - a/car_channel?page=0
+2026-11-28 02:52:39,248 - aiogram.event - INFO - Update id=924769611 is handled. Duration 198 ms by bot id=9228971316
+2026-11-28 02:52:46,636 - root - INFO - a/car_channel?page=20
+2026-11-28 02:52:46,748 - aiogram.event - INFO - Update id=924769612 is handled. Duration 122 ms by bot id=9228971316
+2026-11-28 02:52:47,967 - root - INFO - a/car_channel?page=0
+2026-11-28 02:52:48,086 - aiogram.event - INFO - Update id=924769613 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:52:50,023 - root - INFO - a/car_channel?page=20
+2026-11-28 02:52:50,146 - aiogram.event - INFO - Update id=924769614 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 02:52:56,705 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:52:56,822 - aiogram.event - INFO - Update id=924769615 is handled. Duration 121 ms by bot id=9228971316
+2026-11-28 02:52:59,635 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:52:59,860 - aiogram.event - INFO - Update id=924769616 is handled. Duration 354 ms by bot id=9228971316
+2026-11-28 02:53:01,642 - apscheduler.scheduler - INFO - Removed job 9c7cef3dee524068ad2e0178ce3f18f0
+2026-11-28 02:53:01,642 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:01 CST], next run at: 2026-11-28 08:53:01 CST)" (scheduled at 2026-11-28 08:53:01.634518+08:00)
+2026-11-28 02:53:01,828 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:01 CST], next run at: 2026-11-28 08:53:01 CST)" executed successfully
+2026-11-28 02:53:01,998 - root - INFO - a/car_channel?page=20
+2026-11-28 02:53:02,219 - aiogram.event - INFO - Update id=924769617 is handled. Duration 227 ms by bot id=9228971316
+2026-11-28 02:53:05,225 - root - INFO - a/car_fleet?fleet=25
+2026-11-28 02:53:05,344 - aiogram.event - INFO - Update id=924769618 is handled. Duration 122 ms by bot id=9228971316
+2026-11-28 02:53:06,558 - root - INFO - a/car_input?k=minSub&id=25
+2026-11-28 02:53:06,673 - aiogram.event - INFO - Update id=924769619 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:53:11,143 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:11,371 - aiogram.event - INFO - Update id=924769620 is handled. Duration 363 ms by bot id=9228971316
+2026-11-28 02:53:13,149 - apscheduler.scheduler - INFO - Removed job 8bab42d226d344ca83c50d53bb3f1ab7
+2026-11-28 02:53:13,150 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:13 CST], next run at: 2026-11-28 08:53:13 CST)" (scheduled at 2026-11-28 08:53:13.143381+08:00)
+2026-11-28 02:53:13,256 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:13 CST], next run at: 2026-11-28 08:53:13 CST)" executed successfully
+2026-11-28 02:53:13,262 - root - INFO - a/car_input?k=minRead&id=25
+2026-11-28 02:53:13,399 - aiogram.event - INFO - Update id=924769621 is handled. Duration 140 ms by bot id=9228971316
+2026-11-28 02:53:16,179 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:16,423 - aiogram.event - INFO - Update id=924769622 is handled. Duration 394 ms by bot id=9228971316
+2026-11-28 02:53:17,720 - root - INFO - a/car_ch_state?fleet=25&state=0
+2026-11-28 02:53:17,857 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:17,995 - aiogram.event - INFO - Update id=924769623 is handled. Duration 284 ms by bot id=9228971316
+2026-11-28 02:53:18,185 - apscheduler.scheduler - INFO - Removed job 40d1a8c62bfd40d5a94db5279ceb35cc
+2026-11-28 02:53:18,185 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:18 CST], next run at: 2026-11-28 08:53:18 CST)" (scheduled at 2026-11-28 08:53:18.179743+08:00)
+2026-11-28 02:53:18,270 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:18 CST], next run at: 2026-11-28 08:53:18 CST)" executed successfully
+2026-11-28 02:53:19,424 - root - INFO - a/car_channel
+2026-11-28 02:53:19,570 - aiogram.event - INFO - Update id=924769624 is handled. Duration 156 ms by bot id=9228971316
+2026-11-28 02:53:19,857 - apscheduler.scheduler - INFO - Removed job 11f21cdf0ed1432896b44644c5943622
+2026-11-28 02:53:19,857 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:19 CST], next run at: 2026-11-28 08:53:19 CST)" (scheduled at 2026-11-28 08:53:19.857151+08:00)
+2026-11-28 02:53:19,954 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:19 CST], next run at: 2026-11-28 08:53:19 CST)" executed successfully
+2026-11-28 02:53:21,231 - root - INFO - a/car_channel?page=20
+2026-11-28 02:53:21,345 - aiogram.event - INFO - Update id=924769625 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:53:28,926 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:53:29,055 - aiogram.event - INFO - Update id=924769626 is handled. Duration 136 ms by bot id=9228971316
+2026-11-28 02:53:32,279 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:32,499 - aiogram.event - INFO - Update id=924769627 is handled. Duration 353 ms by bot id=9228971316
+2026-11-28 02:53:33,749 - root - INFO - a/car_channel?page=20
+2026-11-28 02:53:33,878 - aiogram.event - INFO - Update id=924769628 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 02:53:34,282 - apscheduler.scheduler - INFO - Removed job fd5951e471be42ffa93eb404e5d70ce6
+2026-11-28 02:53:34,282 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:34 CST], next run at: 2026-11-28 08:53:34 CST)" (scheduled at 2026-11-28 08:53:34.279651+08:00)
+2026-11-28 02:53:34,368 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:34 CST], next run at: 2026-11-28 08:53:34 CST)" executed successfully
+2026-11-28 02:53:35,095 - root - INFO - a/car_fleet?fleet=26
+2026-11-28 02:53:35,225 - aiogram.event - INFO - Update id=924769629 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 02:53:36,388 - root - INFO - a/car_input?k=minSub&id=26
+2026-11-28 02:53:36,504 - aiogram.event - INFO - Update id=924769630 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:53:41,371 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:41,789 - aiogram.event - INFO - Update id=924769631 is handled. Duration 643 ms by bot id=9228971316
+2026-11-28 02:53:43,147 - root - INFO - a/car_input?k=minRead&id=26
+2026-11-28 02:53:43,277 - aiogram.event - INFO - Update id=924769632 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 02:53:43,386 - apscheduler.scheduler - INFO - Removed job b44018b9c2204412a950365ed13a82af
+2026-11-28 02:53:43,386 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:43 CST], next run at: 2026-11-28 08:53:43 CST)" (scheduled at 2026-11-28 08:53:43.371588+08:00)
+2026-11-28 02:53:43,479 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:43 CST], next run at: 2026-11-28 08:53:43 CST)" executed successfully
+2026-11-28 02:53:45,633 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:45,862 - aiogram.event - INFO - Update id=924769633 is handled. Duration 361 ms by bot id=9228971316
+2026-11-28 02:53:47,106 - root - INFO - a/car_ch_state?fleet=26&state=0
+2026-11-28 02:53:47,297 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:47,416 - aiogram.event - INFO - Update id=924769634 is handled. Duration 320 ms by bot id=9228971316
+2026-11-28 02:53:47,641 - apscheduler.scheduler - INFO - Removed job 0cb9b59a24db45b1960448cebbc377e7
+2026-11-28 02:53:47,641 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:47 CST], next run at: 2026-11-28 08:53:47 CST)" (scheduled at 2026-11-28 08:53:47.633201+08:00)
+2026-11-28 02:53:47,729 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:47 CST], next run at: 2026-11-28 08:53:47 CST)" executed successfully
+2026-11-28 02:53:48,367 - root - INFO - a/car_channel
+2026-11-28 02:53:48,506 - aiogram.event - INFO - Update id=924769635 is handled. Duration 143 ms by bot id=9228971316
+2026-11-28 02:53:49,308 - apscheduler.scheduler - INFO - Removed job cc45323f731c4ca2974e6fe6a1ae32c2
+2026-11-28 02:53:49,309 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:53:49 CST], next run at: 2026-11-28 08:53:49 CST)" (scheduled at 2026-11-28 08:53:49.296911+08:00)
+2026-11-28 02:53:49,432 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:53:49 CST], next run at: 2026-11-28 08:53:49 CST)" executed successfully
+2026-11-28 02:53:50,473 - root - INFO - a/car_channel?page=20
+2026-11-28 02:53:50,598 - aiogram.event - INFO - Update id=924769636 is handled. Duration 131 ms by bot id=9228971316
+2026-11-28 02:53:56,264 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:53:56,373 - aiogram.event - INFO - Update id=924769637 is handled. Duration 112 ms by bot id=9228971316
+2026-11-28 02:53:59,382 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:53:59,593 - aiogram.event - INFO - Update id=924769638 is handled. Duration 346 ms by bot id=9228971316
+2026-11-28 02:54:01,037 - root - INFO - a/car_channel?page=20
+2026-11-28 02:54:01,148 - aiogram.event - INFO - Update id=924769639 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 02:54:01,383 - apscheduler.scheduler - INFO - Removed job 2dd7e44f0dac4f7cba049a0e2f23aa0a
+2026-11-28 02:54:01,384 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:01 CST], next run at: 2026-11-28 08:54:01 CST)" (scheduled at 2026-11-28 08:54:01.381458+08:00)
+2026-11-28 02:54:01,474 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:01 CST], next run at: 2026-11-28 08:54:01 CST)" executed successfully
+2026-11-28 02:54:02,484 - root - INFO - a/car_fleet?fleet=27
+2026-11-28 02:54:02,603 - aiogram.event - INFO - Update id=924769640 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:54:03,534 - root - INFO - a/car_input?k=minSub&id=27
+2026-11-28 02:54:03,762 - aiogram.event - INFO - Update id=924769641 is handled. Duration 231 ms by bot id=9228971316
+2026-11-28 02:54:07,500 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:07,726 - aiogram.event - INFO - Update id=924769642 is handled. Duration 356 ms by bot id=9228971316
+2026-11-28 02:54:09,516 - apscheduler.scheduler - INFO - Removed job 9ba855a2467e4b35bfc30355033ec3cf
+2026-11-28 02:54:09,517 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:09 CST], next run at: 2026-11-28 08:54:09 CST)" (scheduled at 2026-11-28 08:54:09.500338+08:00)
+2026-11-28 02:54:09,569 - root - INFO - a/car_input?k=minRead&id=27
+2026-11-28 02:54:09,598 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:09 CST], next run at: 2026-11-28 08:54:09 CST)" executed successfully
+2026-11-28 02:54:09,699 - aiogram.event - INFO - Update id=924769643 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 02:54:12,280 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:12,504 - aiogram.event - INFO - Update id=924769644 is handled. Duration 353 ms by bot id=9228971316
+2026-11-28 02:54:13,671 - root - INFO - a/car_ch_state?fleet=27&state=0
+2026-11-28 02:54:13,818 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:13,947 - aiogram.event - INFO - Update id=924769645 is handled. Duration 280 ms by bot id=9228971316
+2026-11-28 02:54:14,285 - apscheduler.scheduler - INFO - Removed job a59fd673446d42c69b1ef87f015244e7
+2026-11-28 02:54:14,285 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:14 CST], next run at: 2026-11-28 08:54:14 CST)" (scheduled at 2026-11-28 08:54:14.280295+08:00)
+2026-11-28 02:54:14,370 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:14 CST], next run at: 2026-11-28 08:54:14 CST)" executed successfully
+2026-11-28 02:54:15,189 - root - INFO - a/car_channel
+2026-11-28 02:54:15,319 - aiogram.event - INFO - Update id=924769646 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 02:54:15,819 - apscheduler.scheduler - INFO - Removed job 36da35d98eff427095d77cc614d0fe01
+2026-11-28 02:54:15,819 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:15 CST], next run at: 2026-11-28 08:54:15 CST)" (scheduled at 2026-11-28 08:54:15.818139+08:00)
+2026-11-28 02:54:15,932 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:15 CST], next run at: 2026-11-28 08:54:15 CST)" executed successfully
+2026-11-28 02:54:17,117 - root - INFO - a/car_channel?page=20
+2026-11-28 02:54:17,230 - aiogram.event - INFO - Update id=924769647 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:54:20,397 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:54:20,515 - aiogram.event - INFO - Update id=924769648 is handled. Duration 124 ms by bot id=9228971316
+2026-11-28 02:54:23,464 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:23,680 - aiogram.event - INFO - Update id=924769649 is handled. Duration 612 ms by bot id=9228971316
+2026-11-28 02:54:25,012 - root - INFO - a/car_channel?page=20
+2026-11-28 02:54:25,164 - aiogram.event - INFO - Update id=924769650 is handled. Duration 158 ms by bot id=9228971316
+2026-11-28 02:54:25,471 - apscheduler.scheduler - INFO - Removed job 57ddfefdf69b49388de733cf09b4a152
+2026-11-28 02:54:25,471 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:25 CST], next run at: 2026-11-28 08:54:25 CST)" (scheduled at 2026-11-28 08:54:25.464383+08:00)
+2026-11-28 02:54:25,651 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:25 CST], next run at: 2026-11-28 08:54:25 CST)" executed successfully
+2026-11-28 02:54:26,291 - root - INFO - a/car_fleet?fleet=28
+2026-11-28 02:54:26,561 - aiogram.event - INFO - Update id=924769651 is handled. Duration 279 ms by bot id=9228971316
+2026-11-28 02:54:27,704 - root - INFO - a/car_input?k=minSub&id=28
+2026-11-28 02:54:27,807 - aiogram.event - INFO - Update id=924769652 is handled. Duration 106 ms by bot id=9228971316
+2026-11-28 02:54:31,197 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:31,417 - aiogram.event - INFO - Update id=924769653 is handled. Duration 354 ms by bot id=9228971316
+2026-11-28 02:54:32,592 - root - INFO - a/car_input?k=minRead&id=28
+2026-11-28 02:54:32,706 - aiogram.event - INFO - Update id=924769654 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 02:54:33,209 - apscheduler.scheduler - INFO - Removed job 2dc31077b6cb4e0aaa8891e8c2bd7ded
+2026-11-28 02:54:33,215 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:33 CST], next run at: 2026-11-28 08:54:33 CST)" (scheduled at 2026-11-28 08:54:33.196877+08:00)
+2026-11-28 02:54:33,327 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:33 CST], next run at: 2026-11-28 08:54:33 CST)" executed successfully
+2026-11-28 02:54:34,981 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:35,212 - aiogram.event - INFO - Update id=924769655 is handled. Duration 391 ms by bot id=9228971316
+2026-11-28 02:54:36,454 - root - INFO - a/car_input?k=minSub&id=28
+2026-11-28 02:54:36,632 - aiogram.event - INFO - Update id=924769656 is handled. Duration 184 ms by bot id=9228971316
+2026-11-28 02:54:36,988 - apscheduler.scheduler - INFO - Removed job 27b24015c52c49acadbd4426bd27a653
+2026-11-28 02:54:36,988 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:36 CST], next run at: 2026-11-28 08:54:36 CST)" (scheduled at 2026-11-28 08:54:36.980893+08:00)
+2026-11-28 02:54:37,084 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:36 CST], next run at: 2026-11-28 08:54:36 CST)" executed successfully
+2026-11-28 02:54:44,344 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:44,867 - aiogram.event - INFO - Update id=924769657 is handled. Duration 798 ms by bot id=9228971316
+2026-11-28 02:54:46,354 - apscheduler.scheduler - INFO - Removed job d1c96a3d6c3b48f4aeb3f84d6b835598
+2026-11-28 02:54:46,355 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:46 CST], next run at: 2026-11-28 08:54:46 CST)" (scheduled at 2026-11-28 08:54:46.343466+08:00)
+2026-11-28 02:54:46,467 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:46 CST], next run at: 2026-11-28 08:54:46 CST)" executed successfully
+2026-11-28 02:54:47,668 - root - INFO - a/car_ch_state?fleet=28&state=0
+2026-11-28 02:54:47,792 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:54:47,915 - aiogram.event - INFO - Update id=924769658 is handled. Duration 256 ms by bot id=9228971316
+2026-11-28 02:54:49,086 - root - INFO - a/car_channel
+2026-11-28 02:54:49,220 - aiogram.event - INFO - Update id=924769659 is handled. Duration 140 ms by bot id=9228971316
+2026-11-28 02:54:49,803 - apscheduler.scheduler - INFO - Removed job 1c0d8450b6074e3788bdd70c085a8072
+2026-11-28 02:54:49,803 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:54:49 CST], next run at: 2026-11-28 08:54:49 CST)" (scheduled at 2026-11-28 08:54:49.792299+08:00)
+2026-11-28 02:54:49,937 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:54:49 CST], next run at: 2026-11-28 08:54:49 CST)" executed successfully
+2026-11-28 02:54:51,187 - root - INFO - a/car_channel?page=20
+2026-11-28 02:54:51,305 - aiogram.event - INFO - Update id=924769660 is handled. Duration 121 ms by bot id=9228971316
+2026-11-28 02:54:53,807 - root - INFO - a/car_channel?page=0
+2026-11-28 02:54:53,938 - aiogram.event - INFO - Update id=924769661 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 02:54:56,900 - aiogram.event - INFO - Update id=924769662 is handled. Duration 229 ms by bot id=9228971316
+2026-11-28 02:54:57,875 - root - INFO - r/channel
+2026-11-28 02:54:57,993 - aiogram.event - INFO - Update id=924769663 is handled. Duration 121 ms by bot id=9228971316
+2026-11-28 02:55:08,991 - root - INFO - r/index
+2026-11-28 02:55:09,225 - aiogram.event - INFO - Update id=924769664 is handled. Duration 237 ms by bot id=9228971316
+2026-11-28 02:55:11,404 - aiogram.event - INFO - Update id=924769665 is handled. Duration 144 ms by bot id=9228971316
+2026-11-28 02:55:13,639 - root - INFO - a/ad
+2026-11-28 02:55:13,779 - aiogram.event - INFO - Update id=924769666 is handled. Duration 149 ms by bot id=9228971316
+2026-11-28 02:55:57,351 - aiogram.event - INFO - Update id=924769667 is not handled. Duration 2 ms by bot id=9228971316
+2026-11-28 02:56:00,146 - root - INFO - a/ad_input?k=addAd
+2026-11-28 02:56:00,259 - aiogram.event - INFO - Update id=924769668 is handled. Duration 116 ms by bot id=9228971316
+2026-11-28 02:56:05,466 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:56:05,683 - aiogram.event - INFO - Update id=924769669 is handled. Duration 346 ms by bot id=9228971316
+2026-11-28 02:56:07,476 - apscheduler.scheduler - INFO - Removed job 4a85bff1941b4c9b88e3e125da5420d0
+2026-11-28 02:56:07,477 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:56:07 CST], next run at: 2026-11-28 08:56:07 CST)" (scheduled at 2026-11-28 08:56:07.466137+08:00)
+2026-11-28 02:56:07,583 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:56:07 CST], next run at: 2026-11-28 08:56:07 CST)" executed successfully
+2026-11-28 02:56:08,536 - root - INFO - a/admin
+2026-11-28 02:56:08,662 - aiogram.event - INFO - Update id=924769670 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 02:56:13,338 - root - INFO - a/car
+2026-11-28 02:56:13,451 - aiogram.event - INFO - Update id=924769671 is handled. Duration 116 ms by bot id=9228971316
+2026-11-28 02:56:14,471 - root - INFO - a/car_channel
+2026-11-28 02:56:14,594 - aiogram.event - INFO - Update id=924769672 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:56:16,079 - root - INFO - a/car_channel?page=20
+2026-11-28 02:56:16,199 - aiogram.event - INFO - Update id=924769673 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 02:56:26,607 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:56:26,750 - aiogram.event - INFO - Update id=924769674 is handled. Duration 146 ms by bot id=9228971316
+2026-11-28 02:56:29,981 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:56:30,216 - aiogram.event - INFO - Update id=924769675 is handled. Duration 378 ms by bot id=9228971316
+2026-11-28 02:56:31,568 - root - INFO - a/car_channel?page=20
+2026-11-28 02:56:31,741 - aiogram.event - INFO - Update id=924769676 is handled. Duration 183 ms by bot id=9228971316
+2026-11-28 02:56:31,994 - apscheduler.scheduler - INFO - Removed job 16f2c76d09ab42fca54216ba28b0c249
+2026-11-28 02:56:31,994 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:56:31 CST], next run at: 2026-11-28 08:56:31 CST)" (scheduled at 2026-11-28 08:56:31.981023+08:00)
+2026-11-28 02:56:32,103 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:56:31 CST], next run at: 2026-11-28 08:56:31 CST)" executed successfully
+2026-11-28 02:56:33,185 - root - INFO - a/car_fleet?fleet=29
+2026-11-28 02:56:33,317 - aiogram.event - INFO - Update id=924769677 is handled. Duration 136 ms by bot id=9228971316
+2026-11-28 02:56:35,250 - root - INFO - a/car_input?k=minSub&id=29
+2026-11-28 02:56:35,384 - aiogram.event - INFO - Update id=924769678 is handled. Duration 138 ms by bot id=9228971316
+2026-11-28 02:56:39,426 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:56:39,663 - aiogram.event - INFO - Update id=924769679 is handled. Duration 392 ms by bot id=9228971316
+2026-11-28 02:56:41,152 - root - INFO - a/car_input?k=minRead&id=29
+2026-11-28 02:56:41,290 - aiogram.event - INFO - Update id=924769680 is handled. Duration 148 ms by bot id=9228971316
+2026-11-28 02:56:41,434 - apscheduler.scheduler - INFO - Removed job 5f4628fef4e14c21afde504374f864ff
+2026-11-28 02:56:41,434 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:56:41 CST], next run at: 2026-11-28 08:56:41 CST)" (scheduled at 2026-11-28 08:56:41.426079+08:00)
+2026-11-28 02:56:41,548 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:56:41 CST], next run at: 2026-11-28 08:56:41 CST)" executed successfully
+2026-11-28 02:56:45,132 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:56:45,336 - aiogram.event - INFO - Update id=924769681 is handled. Duration 347 ms by bot id=9228971316
+2026-11-28 02:56:46,790 - root - INFO - a/car_ch_state?fleet=29&state=0
+2026-11-28 02:56:46,926 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:56:47,057 - aiogram.event - INFO - Update id=924769682 is handled. Duration 270 ms by bot id=9228971316
+2026-11-28 02:56:47,135 - apscheduler.scheduler - INFO - Removed job c2807b1fd95c4f548a84daa08495146c
+2026-11-28 02:56:47,135 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:56:47 CST], next run at: 2026-11-28 08:56:47 CST)" (scheduled at 2026-11-28 08:56:47.131206+08:00)
+2026-11-28 02:56:47,224 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:56:47 CST], next run at: 2026-11-28 08:56:47 CST)" executed successfully
+2026-11-28 02:56:48,933 - apscheduler.scheduler - INFO - Removed job c924292c979c40a0a1bfc77bb013a6b2
+2026-11-28 02:56:48,934 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:56:48 CST], next run at: 2026-11-28 08:56:48 CST)" (scheduled at 2026-11-28 08:56:48.925937+08:00)
+2026-11-28 02:56:49,064 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:56:48 CST], next run at: 2026-11-28 08:56:48 CST)" executed successfully
+2026-11-28 02:56:50,215 - root - INFO - a/car_channel
+2026-11-28 02:56:50,345 - aiogram.event - INFO - Update id=924769683 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 02:56:51,704 - root - INFO - a/car_channel?page=20
+2026-11-28 02:56:51,825 - aiogram.event - INFO - Update id=924769684 is handled. Duration 124 ms by bot id=9228971316
+2026-11-28 02:57:01,090 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:57:01,211 - aiogram.event - INFO - Update id=924769685 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 02:57:05,806 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:06,101 - aiogram.event - INFO - Update id=924769686 is handled. Duration 522 ms by bot id=9228971316
+2026-11-28 02:57:07,542 - root - INFO - a/car_channel?page=20
+2026-11-28 02:57:07,654 - aiogram.event - INFO - Update id=924769687 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:57:07,815 - apscheduler.scheduler - INFO - Removed job ccd33fc9d4134843bcf104b49ee5fbae
+2026-11-28 02:57:07,816 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:07 CST], next run at: 2026-11-28 08:57:07 CST)" (scheduled at 2026-11-28 08:57:07.806512+08:00)
+2026-11-28 02:57:07,906 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:07 CST], next run at: 2026-11-28 08:57:07 CST)" executed successfully
+2026-11-28 02:57:08,873 - root - INFO - a/car_fleet?fleet=30
+2026-11-28 02:57:08,989 - aiogram.event - INFO - Update id=924769688 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 02:57:10,104 - root - INFO - a/car_input?k=minSub&id=30
+2026-11-28 02:57:10,213 - aiogram.event - INFO - Update id=924769689 is handled. Duration 116 ms by bot id=9228971316
+2026-11-28 02:57:14,270 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:14,538 - aiogram.event - INFO - Update id=924769690 is handled. Duration 395 ms by bot id=9228971316
+2026-11-28 02:57:15,868 - root - INFO - a/car_input?k=minRead&id=30
+2026-11-28 02:57:15,979 - aiogram.event - INFO - Update id=924769691 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 02:57:16,284 - apscheduler.scheduler - INFO - Removed job e6f8d829b3a64c6a8457cefcbad9c12f
+2026-11-28 02:57:16,285 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:16 CST], next run at: 2026-11-28 08:57:16 CST)" (scheduled at 2026-11-28 08:57:16.270411+08:00)
+2026-11-28 02:57:16,382 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:16 CST], next run at: 2026-11-28 08:57:16 CST)" executed successfully
+2026-11-28 02:57:18,420 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:18,656 - aiogram.event - INFO - Update id=924769692 is handled. Duration 375 ms by bot id=9228971316
+2026-11-28 02:57:19,960 - root - INFO - a/car_ch_state?fleet=30&state=0
+2026-11-28 02:57:20,096 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:20,353 - aiogram.event - INFO - Update id=924769693 is handled. Duration 398 ms by bot id=9228971316
+2026-11-28 02:57:20,427 - apscheduler.scheduler - INFO - Removed job 5c2d0aa7cc6e4e418c92de0e85941706
+2026-11-28 02:57:20,427 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:20 CST], next run at: 2026-11-28 08:57:20 CST)" (scheduled at 2026-11-28 08:57:20.419578+08:00)
+2026-11-28 02:57:20,514 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:20 CST], next run at: 2026-11-28 08:57:20 CST)" executed successfully
+2026-11-28 02:57:21,650 - root - INFO - a/car_channel
+2026-11-28 02:57:21,776 - aiogram.event - INFO - Update id=924769694 is handled. Duration 130 ms by bot id=9228971316
+2026-11-28 02:57:22,108 - apscheduler.scheduler - INFO - Removed job 5b51559e854846deb438844532287e3d
+2026-11-28 02:57:22,108 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:22 CST], next run at: 2026-11-28 08:57:22 CST)" (scheduled at 2026-11-28 08:57:22.096030+08:00)
+2026-11-28 02:57:22,220 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:22 CST], next run at: 2026-11-28 08:57:22 CST)" executed successfully
+2026-11-28 02:57:23,409 - root - INFO - a/car_channel?page=20
+2026-11-28 02:57:23,604 - aiogram.event - INFO - Update id=924769695 is handled. Duration 199 ms by bot id=9228971316
+2026-11-28 02:57:29,503 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:57:29,636 - aiogram.event - INFO - Update id=924769696 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:57:32,989 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:33,225 - aiogram.event - INFO - Update id=924769697 is handled. Duration 368 ms by bot id=9228971316
+2026-11-28 02:57:34,446 - root - INFO - a/car_channel?page=20
+2026-11-28 02:57:34,561 - aiogram.event - INFO - Update id=924769698 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 02:57:34,989 - apscheduler.scheduler - INFO - Removed job a729565964bb4db09b9cf678320650fc
+2026-11-28 02:57:34,990 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:34 CST], next run at: 2026-11-28 08:57:34 CST)" (scheduled at 2026-11-28 08:57:34.989036+08:00)
+2026-11-28 02:57:35,161 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:34 CST], next run at: 2026-11-28 08:57:34 CST)" executed successfully
+2026-11-28 02:57:37,361 - root - INFO - a/car_fleet?fleet=31
+2026-11-28 02:57:37,491 - aiogram.event - INFO - Update id=924769699 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 02:57:39,413 - root - INFO - a/car_input?k=minSub&id=31
+2026-11-28 02:57:39,520 - aiogram.event - INFO - Update id=924769700 is handled. Duration 110 ms by bot id=9228971316
+2026-11-28 02:57:43,557 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:43,790 - aiogram.event - INFO - Update id=924769701 is handled. Duration 367 ms by bot id=9228971316
+2026-11-28 02:57:45,129 - root - INFO - a/car_input?k=minRead&id=31
+2026-11-28 02:57:45,397 - aiogram.event - INFO - Update id=924769702 is handled. Duration 279 ms by bot id=9228971316
+2026-11-28 02:57:45,562 - apscheduler.scheduler - INFO - Removed job b26de7dd50b2490892c44f608c1ac89c
+2026-11-28 02:57:45,563 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:45 CST], next run at: 2026-11-28 08:57:45 CST)" (scheduled at 2026-11-28 08:57:45.557061+08:00)
+2026-11-28 02:57:45,758 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:45 CST], next run at: 2026-11-28 08:57:45 CST)" executed successfully
+2026-11-28 02:57:47,794 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:48,018 - aiogram.event - INFO - Update id=924769703 is handled. Duration 355 ms by bot id=9228971316
+2026-11-28 02:57:49,627 - root - INFO - a/car_ch_state?fleet=31&state=0
+2026-11-28 02:57:49,758 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:57:49,809 - apscheduler.scheduler - INFO - Removed job c6295fd336ee495db3a1cef8fff5e3c1
+2026-11-28 02:57:49,809 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:49 CST], next run at: 2026-11-28 08:57:49 CST)" (scheduled at 2026-11-28 08:57:49.793900+08:00)
+2026-11-28 02:57:49,876 - aiogram.event - INFO - Update id=924769704 is handled. Duration 257 ms by bot id=9228971316
+2026-11-28 02:57:50,044 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:49 CST], next run at: 2026-11-28 08:57:49 CST)" executed successfully
+2026-11-28 02:57:50,984 - root - INFO - a/car_channel
+2026-11-28 02:57:51,110 - aiogram.event - INFO - Update id=924769705 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 02:57:51,765 - apscheduler.scheduler - INFO - Removed job 2fd88d6017e44b53b812769ca42f73b9
+2026-11-28 02:57:51,765 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:57:51 CST], next run at: 2026-11-28 08:57:51 CST)" (scheduled at 2026-11-28 08:57:51.758495+08:00)
+2026-11-28 02:57:51,860 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:57:51 CST], next run at: 2026-11-28 08:57:51 CST)" executed successfully
+2026-11-28 02:57:53,135 - root - INFO - a/car_channel?page=20
+2026-11-28 02:57:53,258 - aiogram.event - INFO - Update id=924769706 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 02:57:58,581 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:57:58,695 - aiogram.event - INFO - Update id=924769707 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 02:58:02,200 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:58:02,431 - aiogram.event - INFO - Update id=924769708 is handled. Duration 399 ms by bot id=9228971316
+2026-11-28 02:58:03,569 - root - INFO - a/car_channel?page=20
+2026-11-28 02:58:03,696 - aiogram.event - INFO - Update id=924769709 is handled. Duration 130 ms by bot id=9228971316
+2026-11-28 02:58:04,215 - apscheduler.scheduler - INFO - Removed job e19711740e394586b35b06b88d5d3c15
+2026-11-28 02:58:04,216 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:58:04 CST], next run at: 2026-11-28 08:58:04 CST)" (scheduled at 2026-11-28 08:58:04.200621+08:00)
+2026-11-28 02:58:04,327 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:58:04 CST], next run at: 2026-11-28 08:58:04 CST)" executed successfully
+2026-11-28 02:58:04,846 - root - INFO - a/car_fleet?fleet=32
+2026-11-28 02:58:04,978 - aiogram.event - INFO - Update id=924769710 is handled. Duration 141 ms by bot id=9228971316
+2026-11-28 02:58:06,104 - root - INFO - a/car_input?k=minSub&id=32
+2026-11-28 02:58:06,242 - aiogram.event - INFO - Update id=924769711 is handled. Duration 141 ms by bot id=9228971316
+2026-11-28 02:58:10,109 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:58:10,347 - aiogram.event - INFO - Update id=924769712 is handled. Duration 500 ms by bot id=9228971316
+2026-11-28 02:58:11,721 - root - INFO - a/car_input?k=minRead&id=32
+2026-11-28 02:58:11,876 - aiogram.event - INFO - Update id=924769713 is handled. Duration 159 ms by bot id=9228971316
+2026-11-28 02:58:12,118 - apscheduler.scheduler - INFO - Removed job d9a2ba20f423468e88c68d48c13793e6
+2026-11-28 02:58:12,118 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:58:12 CST], next run at: 2026-11-28 08:58:12 CST)" (scheduled at 2026-11-28 08:58:12.108936+08:00)
+2026-11-28 02:58:12,202 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:58:12 CST], next run at: 2026-11-28 08:58:12 CST)" executed successfully
+2026-11-28 02:58:14,830 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:58:15,037 - aiogram.event - INFO - Update id=924769714 is handled. Duration 348 ms by bot id=9228971316
+2026-11-28 02:58:16,405 - root - INFO - a/car_ch_state?fleet=32&state=0
+2026-11-28 02:58:16,547 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:58:16,703 - aiogram.event - INFO - Update id=924769715 is handled. Duration 302 ms by bot id=9228971316
+2026-11-28 02:58:16,830 - apscheduler.scheduler - INFO - Removed job 333dd14f30fe4c76adfd509f069cd7dd
+2026-11-28 02:58:16,831 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:58:16 CST], next run at: 2026-11-28 08:58:16 CST)" (scheduled at 2026-11-28 08:58:16.829994+08:00)
+2026-11-28 02:58:16,921 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:58:16 CST], next run at: 2026-11-28 08:58:16 CST)" executed successfully
+2026-11-28 02:58:17,833 - root - INFO - a/car_channel
+2026-11-28 02:58:17,998 - aiogram.event - INFO - Update id=924769716 is handled. Duration 170 ms by bot id=9228971316
+2026-11-28 02:58:18,555 - apscheduler.scheduler - INFO - Removed job 8991f81822e04847b4c5d50456b3bc63
+2026-11-28 02:58:18,555 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:58:18 CST], next run at: 2026-11-28 08:58:18 CST)" (scheduled at 2026-11-28 08:58:18.547028+08:00)
+2026-11-28 02:58:18,664 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:58:18 CST], next run at: 2026-11-28 08:58:18 CST)" executed successfully
+2026-11-28 02:58:19,638 - root - INFO - a/car_channel?page=20
+2026-11-28 02:58:19,771 - aiogram.event - INFO - Update id=924769717 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 02:58:46,425 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:58:46,533 - aiogram.event - INFO - Update id=924769718 is handled. Duration 112 ms by bot id=9228971316
+2026-11-28 02:58:49,884 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:58:50,124 - aiogram.event - INFO - Update id=924769719 is handled. Duration 372 ms by bot id=9228971316
+2026-11-28 02:58:51,885 - apscheduler.scheduler - INFO - Removed job 022c0eacc1724c8db057612e44d25cd3
+2026-11-28 02:58:51,885 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:58:51 CST], next run at: 2026-11-28 08:58:51 CST)" (scheduled at 2026-11-28 08:58:51.883764+08:00)
+2026-11-28 02:58:52,070 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:58:51 CST], next run at: 2026-11-28 08:58:51 CST)" executed successfully
+2026-11-28 02:58:53,091 - root - INFO - a/car_channel?page=20
+2026-11-28 02:58:53,298 - aiogram.event - INFO - Update id=924769720 is handled. Duration 209 ms by bot id=9228971316
+2026-11-28 02:58:55,108 - root - INFO - a/car_fleet?fleet=33
+2026-11-28 02:58:55,230 - aiogram.event - INFO - Update id=924769721 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 02:58:56,439 - root - INFO - a/car_input?k=minSub&id=33
+2026-11-28 02:58:56,555 - aiogram.event - INFO - Update id=924769722 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:59:02,271 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:02,540 - aiogram.event - INFO - Update id=924769723 is handled. Duration 1067 ms by bot id=9228971316
+2026-11-28 02:59:04,139 - root - INFO - a/car_input?k=minRead&id=33
+2026-11-28 02:59:04,267 - aiogram.event - INFO - Update id=924769724 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:59:04,282 - apscheduler.scheduler - INFO - Removed job 22c262cc517b4d62bd2b46673b06306d
+2026-11-28 02:59:04,283 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:04 CST], next run at: 2026-11-28 08:59:04 CST)" (scheduled at 2026-11-28 08:59:04.271546+08:00)
+2026-11-28 02:59:04,369 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:04 CST], next run at: 2026-11-28 08:59:04 CST)" executed successfully
+2026-11-28 02:59:07,711 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:08,207 - aiogram.event - INFO - Update id=924769725 is handled. Duration 647 ms by bot id=9228971316
+2026-11-28 02:59:09,621 - root - INFO - a/car_ch_state?fleet=33&state=0
+2026-11-28 02:59:09,725 - apscheduler.scheduler - INFO - Removed job 06bf1d19845a43aca3ed6ca97affb70e
+2026-11-28 02:59:09,726 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:09 CST], next run at: 2026-11-28 08:59:09 CST)" (scheduled at 2026-11-28 08:59:09.711559+08:00)
+2026-11-28 02:59:09,746 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:09,872 - aiogram.event - INFO - Update id=924769726 is handled. Duration 259 ms by bot id=9228971316
+2026-11-28 02:59:09,981 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:09 CST], next run at: 2026-11-28 08:59:09 CST)" executed successfully
+2026-11-28 02:59:10,725 - root - INFO - a/car_channel
+2026-11-28 02:59:10,859 - aiogram.event - INFO - Update id=924769727 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:59:11,756 - apscheduler.scheduler - INFO - Removed job 85afdb261eca4a188e297f175b97f258
+2026-11-28 02:59:11,756 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:11 CST], next run at: 2026-11-28 08:59:11 CST)" (scheduled at 2026-11-28 08:59:11.746488+08:00)
+2026-11-28 02:59:11,886 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:11 CST], next run at: 2026-11-28 08:59:11 CST)" executed successfully
+2026-11-28 02:59:12,995 - root - INFO - a/car_channel?page=20
+2026-11-28 02:59:13,120 - aiogram.event - INFO - Update id=924769728 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 02:59:16,850 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:59:16,957 - aiogram.event - INFO - Update id=924769729 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 02:59:20,363 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:20,585 - aiogram.event - INFO - Update id=924769730 is handled. Duration 513 ms by bot id=9228971316
+2026-11-28 02:59:21,642 - root - INFO - a/car_channel?page=20
+2026-11-28 02:59:21,777 - aiogram.event - INFO - Update id=924769731 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 02:59:22,370 - apscheduler.scheduler - INFO - Removed job a5a3d2a9ff064f6aa8f6229cfb7198c7
+2026-11-28 02:59:22,371 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:22 CST], next run at: 2026-11-28 08:59:22 CST)" (scheduled at 2026-11-28 08:59:22.363598+08:00)
+2026-11-28 02:59:22,488 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:22 CST], next run at: 2026-11-28 08:59:22 CST)" executed successfully
+2026-11-28 02:59:24,094 - root - INFO - a/car_fleet?fleet=34
+2026-11-28 02:59:24,214 - aiogram.event - INFO - Update id=924769732 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 02:59:26,426 - root - INFO - a/car_input?k=minSub&id=34
+2026-11-28 02:59:26,537 - aiogram.event - INFO - Update id=924769733 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 02:59:29,830 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:30,057 - aiogram.event - INFO - Update id=924769734 is handled. Duration 357 ms by bot id=9228971316
+2026-11-28 02:59:31,327 - root - INFO - a/car_input?k=minRead&id=34
+2026-11-28 02:59:31,461 - aiogram.event - INFO - Update id=924769735 is handled. Duration 147 ms by bot id=9228971316
+2026-11-28 02:59:31,836 - apscheduler.scheduler - INFO - Removed job 7327e6f7801c41ad876b02c741497056
+2026-11-28 02:59:31,837 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:31 CST], next run at: 2026-11-28 08:59:31 CST)" (scheduled at 2026-11-28 08:59:31.830024+08:00)
+2026-11-28 02:59:31,940 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:31 CST], next run at: 2026-11-28 08:59:31 CST)" executed successfully
+2026-11-28 02:59:37,228 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:37,429 - aiogram.event - INFO - Update id=924769736 is handled. Duration 347 ms by bot id=9228971316
+2026-11-28 02:59:39,244 - apscheduler.scheduler - INFO - Removed job 0a2561d905b848688fa90e1b6cebef31
+2026-11-28 02:59:39,244 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:39 CST], next run at: 2026-11-28 08:59:39 CST)" (scheduled at 2026-11-28 08:59:39.228180+08:00)
+2026-11-28 02:59:39,445 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:39 CST], next run at: 2026-11-28 08:59:39 CST)" executed successfully
+2026-11-28 02:59:40,077 - root - INFO - a/car_ch_state?fleet=34&state=0
+2026-11-28 02:59:40,204 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:40,332 - aiogram.event - INFO - Update id=924769737 is handled. Duration 260 ms by bot id=9228971316
+2026-11-28 02:59:42,209 - apscheduler.scheduler - INFO - Removed job 33994bd525484504ae88da81f978a8e1
+2026-11-28 02:59:42,210 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:42 CST], next run at: 2026-11-28 08:59:42 CST)" (scheduled at 2026-11-28 08:59:42.203806+08:00)
+2026-11-28 02:59:42,317 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:42 CST], next run at: 2026-11-28 08:59:42 CST)" executed successfully
+2026-11-28 02:59:43,432 - root - INFO - a/car_channel
+2026-11-28 02:59:43,555 - aiogram.event - INFO - Update id=924769738 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 02:59:44,608 - root - INFO - a/car_channel?page=20
+2026-11-28 02:59:44,738 - aiogram.event - INFO - Update id=924769739 is handled. Duration 136 ms by bot id=9228971316
+2026-11-28 02:59:47,545 - root - INFO - a/car_input?k=addCar
+2026-11-28 02:59:47,655 - aiogram.event - INFO - Update id=924769740 is handled. Duration 113 ms by bot id=9228971316
+2026-11-28 02:59:50,772 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:51,001 - aiogram.event - INFO - Update id=924769741 is handled. Duration 372 ms by bot id=9228971316
+2026-11-28 02:59:52,424 - root - INFO - a/car_channel?page=20
+2026-11-28 02:59:52,543 - aiogram.event - INFO - Update id=924769742 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 02:59:52,780 - apscheduler.scheduler - INFO - Removed job 386ffcb47cf34bc0aa9a937c069af8bf
+2026-11-28 02:59:52,781 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 08:59:52 CST], next run at: 2026-11-28 08:59:52 CST)" (scheduled at 2026-11-28 08:59:52.772051+08:00)
+2026-11-28 02:59:52,889 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 08:59:52 CST], next run at: 2026-11-28 08:59:52 CST)" executed successfully
+2026-11-28 02:59:53,781 - root - INFO - a/car_fleet?fleet=35
+2026-11-28 02:59:53,908 - aiogram.event - INFO - Update id=924769743 is handled. Duration 130 ms by bot id=9228971316
+2026-11-28 02:59:54,997 - root - INFO - a/car_input?k=minSub&id=35
+2026-11-28 02:59:55,245 - aiogram.event - INFO - Update id=924769744 is handled. Duration 252 ms by bot id=9228971316
+2026-11-28 02:59:58,394 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 02:59:58,744 - aiogram.event - INFO - Update id=924769745 is handled. Duration 540 ms by bot id=9228971316
+2026-11-28 02:59:59,829 - root - INFO - a/car_input?k=minRead&id=35
+2026-11-28 02:59:59,957 - aiogram.event - INFO - Update id=924769746 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 03:00:00,398 - apscheduler.scheduler - INFO - Removed job e82cb728965746b98ea74d692c114136
+2026-11-28 03:00:00,398 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:00:00 CST], next run at: 2026-11-28 09:00:00 CST)" (scheduled at 2026-11-28 09:00:00.393935+08:00)
+2026-11-28 03:00:00,500 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:00:00 CST], next run at: 2026-11-28 09:00:00 CST)" executed successfully
+2026-11-28 03:00:03,544 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:00:03,750 - aiogram.event - INFO - Update id=924769747 is handled. Duration 322 ms by bot id=9228971316
+2026-11-28 03:00:04,918 - root - INFO - a/car_ch_state?fleet=35&state=0
+2026-11-28 03:00:05,065 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:00:05,183 - aiogram.event - INFO - Update id=924769748 is handled. Duration 272 ms by bot id=9228971316
+2026-11-28 03:00:05,553 - apscheduler.scheduler - INFO - Removed job b117fe0cb3404c088474a06320a2f3d8
+2026-11-28 03:00:05,553 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:00:05 CST], next run at: 2026-11-28 09:00:05 CST)" (scheduled at 2026-11-28 09:00:05.544642+08:00)
+2026-11-28 03:00:05,647 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:00:05 CST], next run at: 2026-11-28 09:00:05 CST)" executed successfully
+2026-11-28 03:00:06,287 - root - INFO - a/car_channel
+2026-11-28 03:00:06,489 - aiogram.event - INFO - Update id=924769749 is handled. Duration 205 ms by bot id=9228971316
+2026-11-28 03:00:07,067 - apscheduler.scheduler - INFO - Removed job dfd01056ffc44a9e81ee65dc22dac7d8
+2026-11-28 03:00:07,067 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:00:07 CST], next run at: 2026-11-28 09:00:07 CST)" (scheduled at 2026-11-28 09:00:07.065089+08:00)
+2026-11-28 03:00:07,180 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:00:07 CST], next run at: 2026-11-28 09:00:07 CST)" executed successfully
+2026-11-28 03:00:08,217 - root - INFO - a/car_channel?page=20
+2026-11-28 03:00:08,343 - aiogram.event - INFO - Update id=924769750 is handled. Duration 130 ms by bot id=9228971316
+2026-11-28 03:00:16,465 - root - INFO - a/car_input?k=addCar
+2026-11-28 03:00:16,597 - aiogram.event - INFO - Update id=924769751 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 03:00:19,686 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:00:20,149 - aiogram.event - INFO - Update id=924769752 is handled. Duration 614 ms by bot id=9228971316
+2026-11-28 03:00:21,696 - apscheduler.scheduler - INFO - Removed job 7b53433f348b4d86b460f72a918a0712
+2026-11-28 03:00:21,696 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:00:21 CST], next run at: 2026-11-28 09:00:21 CST)" (scheduled at 2026-11-28 09:00:21.686660+08:00)
+2026-11-28 03:00:21,832 - root - INFO - a/car_channel?page=20
+2026-11-28 03:00:21,863 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:00:21 CST], next run at: 2026-11-28 09:00:21 CST)" executed successfully
+2026-11-28 03:00:22,065 - aiogram.event - INFO - Update id=924769753 is handled. Duration 240 ms by bot id=9228971316
+2026-11-28 03:00:23,709 - root - INFO - a/car_fleet?fleet=36
+2026-11-28 03:00:23,864 - aiogram.event - INFO - Update id=924769754 is handled. Duration 160 ms by bot id=9228971316
+2026-11-28 03:00:26,853 - root - INFO - a/car_input?k=minSub&id=36
+2026-11-28 03:00:26,998 - aiogram.event - INFO - Update id=924769755 is handled. Duration 148 ms by bot id=9228971316
+2026-11-28 03:00:30,462 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:00:30,704 - aiogram.event - INFO - Update id=924769756 is handled. Duration 604 ms by bot id=9228971316
+2026-11-28 03:00:32,027 - root - INFO - a/car_input?k=minRead&id=36
+2026-11-28 03:00:32,136 - aiogram.event - INFO - Update id=924769757 is handled. Duration 116 ms by bot id=9228971316
+2026-11-28 03:00:32,471 - apscheduler.scheduler - INFO - Removed job aa758a3b15dc4f29ba86637bb440c780
+2026-11-28 03:00:32,471 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:00:32 CST], next run at: 2026-11-28 09:00:32 CST)" (scheduled at 2026-11-28 09:00:32.461611+08:00)
+2026-11-28 03:00:32,585 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:00:32 CST], next run at: 2026-11-28 09:00:32 CST)" executed successfully
+2026-11-28 03:00:35,962 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:00:36,170 - aiogram.event - INFO - Update id=924769758 is handled. Duration 415 ms by bot id=9228971316
+2026-11-28 03:00:37,554 - root - INFO - a/car_ch_state?fleet=36&state=0
+2026-11-28 03:00:37,696 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:00:37,817 - aiogram.event - INFO - Update id=924769759 is handled. Duration 267 ms by bot id=9228971316
+2026-11-28 03:00:37,977 - apscheduler.scheduler - INFO - Removed job 3468093c117542139dbce451a1e3cc77
+2026-11-28 03:00:37,978 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:00:37 CST], next run at: 2026-11-28 09:00:37 CST)" (scheduled at 2026-11-28 09:00:37.961735+08:00)
+2026-11-28 03:00:38,097 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:00:37 CST], next run at: 2026-11-28 09:00:37 CST)" executed successfully
+2026-11-28 03:00:38,967 - root - INFO - a/car_channel
+2026-11-28 03:00:39,087 - aiogram.event - INFO - Update id=924769760 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 03:00:39,707 - apscheduler.scheduler - INFO - Removed job f9d7eb2b1ffd4f26b4fedc8fb6d21823
+2026-11-28 03:00:39,707 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:00:39 CST], next run at: 2026-11-28 09:00:39 CST)" (scheduled at 2026-11-28 09:00:39.695378+08:00)
+2026-11-28 03:00:39,811 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:00:39 CST], next run at: 2026-11-28 09:00:39 CST)" executed successfully
+2026-11-28 03:00:41,072 - root - INFO - a/car_channel?page=20
+2026-11-28 03:00:41,194 - aiogram.event - INFO - Update id=924769761 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 03:00:43,106 - root - INFO - a/car_channel?page=0
+2026-11-28 03:00:43,235 - aiogram.event - INFO - Update id=924769762 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 03:00:46,959 - root - INFO - a/car_channel?page=20
+2026-11-28 03:00:47,204 - aiogram.event - INFO - Update id=924769763 is handled. Duration 248 ms by bot id=9228971316
+2026-11-28 03:00:50,324 - root - INFO - a/car_channel?page=0
+2026-11-28 03:00:50,442 - aiogram.event - INFO - Update id=924769764 is handled. Duration 121 ms by bot id=9228971316
+2026-11-28 03:00:53,792 - root - INFO - a/car
+2026-11-28 03:00:53,903 - aiogram.event - INFO - Update id=924769765 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 03:00:54,991 - root - INFO - a/admin
+2026-11-28 03:00:55,088 - aiogram.event - INFO - Update id=924769766 is handled. Duration 100 ms by bot id=9228971316
+2026-11-28 03:00:57,873 - aiogram.event - INFO - Update id=924769767 is handled. Duration 600 ms by bot id=9228971316
+2026-11-28 03:00:59,027 - root - INFO - r/channel
+2026-11-28 03:00:59,168 - aiogram.event - INFO - Update id=924769768 is handled. Duration 144 ms by bot id=9228971316
+2026-11-28 03:01:04,083 - root - INFO - r/channel?page=30
+2026-11-28 03:01:04,211 - aiogram.event - INFO - Update id=924769769 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 03:01:07,081 - root - INFO - r/channel?page=0
+2026-11-28 03:01:07,207 - aiogram.event - INFO - Update id=924769770 is handled. Duration 131 ms by bot id=9228971316
+2026-11-28 03:01:07,976 - root - INFO - r/channel?page=30
+2026-11-28 03:01:08,106 - aiogram.event - INFO - Update id=924769771 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 03:01:09,809 - root - INFO - r/channel?page=0
+2026-11-28 03:01:10,057 - aiogram.event - INFO - Update id=924769772 is handled. Duration 251 ms by bot id=9228971316
+2026-11-28 03:01:11,092 - root - INFO - r/channel?page=30
+2026-11-28 03:01:11,234 - aiogram.event - INFO - Update id=924769773 is handled. Duration 145 ms by bot id=9228971316
+2026-11-28 03:01:13,140 - root - INFO - r/channel?page=0
+2026-11-28 03:01:13,262 - aiogram.event - INFO - Update id=924769774 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 03:01:14,685 - root - INFO - r/channel?page=30
+2026-11-28 03:01:14,818 - aiogram.event - INFO - Update id=924769775 is handled. Duration 140 ms by bot id=9228971316
+2026-11-28 03:01:16,591 - root - INFO - r/channel?page=0
+2026-11-28 03:01:16,738 - aiogram.event - INFO - Update id=924769776 is handled. Duration 158 ms by bot id=9228971316
+2026-11-28 03:01:18,614 - root - INFO - r/index
+2026-11-28 03:01:18,751 - aiogram.event - INFO - Update id=924769777 is handled. Duration 141 ms by bot id=9228971316
+2026-11-28 03:01:21,057 - aiogram.event - INFO - Update id=924769778 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 03:01:22,993 - root - INFO - a/car
+2026-11-28 03:01:23,107 - aiogram.event - INFO - Update id=924769779 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 03:01:24,023 - root - INFO - a/car_channel
+2026-11-28 03:01:24,140 - aiogram.event - INFO - Update id=924769780 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 03:01:26,421 - root - INFO - a/car_channel?page=20
+2026-11-28 03:01:26,541 - aiogram.event - INFO - Update id=924769781 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 03:01:32,516 - root - INFO - a/car_input?k=addCar
+2026-11-28 03:01:32,677 - aiogram.event - INFO - Update id=924769782 is handled. Duration 165 ms by bot id=9228971316
+2026-11-28 03:01:35,376 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:01:35,588 - aiogram.event - INFO - Update id=924769783 is handled. Duration 341 ms by bot id=9228971316
+2026-11-28 03:01:37,384 - apscheduler.scheduler - INFO - Removed job f0308cc7ccd94a7a948cedfaaece6be3
+2026-11-28 03:01:37,385 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:01:37 CST], next run at: 2026-11-28 09:01:37 CST)" (scheduled at 2026-11-28 09:01:37.376430+08:00)
+2026-11-28 03:01:37,477 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:01:37 CST], next run at: 2026-11-28 09:01:37 CST)" executed successfully
+2026-11-28 03:01:39,116 - root - INFO - a/car_channel?page=20
+2026-11-28 03:01:39,233 - aiogram.event - INFO - Update id=924769784 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 03:01:40,114 - root - INFO - a/car_fleet?fleet=37
+2026-11-28 03:01:40,225 - aiogram.event - INFO - Update id=924769785 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 03:01:42,359 - root - INFO - a/car_input?k=minSub&id=37
+2026-11-28 03:01:42,472 - aiogram.event - INFO - Update id=924769786 is handled. Duration 116 ms by bot id=9228971316
+2026-11-28 03:01:49,791 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:01:50,013 - aiogram.event - INFO - Update id=924769787 is handled. Duration 353 ms by bot id=9228971316
+2026-11-28 03:01:51,235 - root - INFO - a/car_input?k=minRead&id=37
+2026-11-28 03:01:51,528 - aiogram.event - INFO - Update id=924769788 is handled. Duration 297 ms by bot id=9228971316
+2026-11-28 03:01:51,795 - apscheduler.scheduler - INFO - Removed job d40488ad2c104fd5b9b62ca5787a7416
+2026-11-28 03:01:51,796 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:01:51 CST], next run at: 2026-11-28 09:01:51 CST)" (scheduled at 2026-11-28 09:01:51.791360+08:00)
+2026-11-28 03:01:51,891 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:01:51 CST], next run at: 2026-11-28 09:01:51 CST)" executed successfully
+2026-11-28 03:01:56,017 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:01:56,545 - aiogram.event - INFO - Update id=924769789 is handled. Duration 802 ms by bot id=9228971316
+2026-11-28 03:01:58,023 - apscheduler.scheduler - INFO - Removed job 8bc434a2ff3c4cebb51f62494100a08e
+2026-11-28 03:01:58,024 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:01:58 CST], next run at: 2026-11-28 09:01:58 CST)" (scheduled at 2026-11-28 09:01:58.017475+08:00)
+2026-11-28 03:01:58,144 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:01:58 CST], next run at: 2026-11-28 09:01:58 CST)" executed successfully
+2026-11-28 03:01:58,183 - root - INFO - a/car_ch_state?fleet=37&state=0
+2026-11-28 03:01:58,310 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:01:58,433 - aiogram.event - INFO - Update id=924769790 is handled. Duration 254 ms by bot id=9228971316
+2026-11-28 03:01:59,545 - root - INFO - a/car_channel
+2026-11-28 03:01:59,670 - aiogram.event - INFO - Update id=924769791 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 03:02:00,320 - apscheduler.scheduler - INFO - Removed job 8ecc41ed42d444a5bc6946e6178a47e4
+2026-11-28 03:02:00,320 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:02:00 CST], next run at: 2026-11-28 09:02:00 CST)" (scheduled at 2026-11-28 09:02:00.310564+08:00)
+2026-11-28 03:02:00,437 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:02:00 CST], next run at: 2026-11-28 09:02:00 CST)" executed successfully
+2026-11-28 03:02:01,463 - root - INFO - a/car_channel?page=20
+2026-11-28 03:02:01,580 - aiogram.event - INFO - Update id=924769792 is handled. Duration 121 ms by bot id=9228971316
+2026-11-28 03:02:09,484 - root - INFO - a/car_input?k=addCar
+2026-11-28 03:02:09,617 - aiogram.event - INFO - Update id=924769793 is handled. Duration 136 ms by bot id=9228971316
+2026-11-28 03:02:13,714 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:02:13,950 - aiogram.event - INFO - Update id=924769794 is handled. Duration 386 ms by bot id=9228971316
+2026-11-28 03:02:15,538 - root - INFO - a/car_channel?page=20
+2026-11-28 03:02:15,697 - aiogram.event - INFO - Update id=924769795 is handled. Duration 162 ms by bot id=9228971316
+2026-11-28 03:02:15,716 - apscheduler.scheduler - INFO - Removed job 63180487ebc84b4c8582580462862ed7
+2026-11-28 03:02:15,716 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:02:15 CST], next run at: 2026-11-28 09:02:15 CST)" (scheduled at 2026-11-28 09:02:15.714032+08:00)
+2026-11-28 03:02:15,802 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:02:15 CST], next run at: 2026-11-28 09:02:15 CST)" executed successfully
+2026-11-28 03:02:16,937 - root - INFO - a/car_fleet?fleet=38
+2026-11-28 03:02:17,524 - aiogram.event - INFO - Update id=924769796 is handled. Duration 590 ms by bot id=9228971316
+2026-11-28 03:02:18,349 - root - INFO - a/car_input?k=minSub&id=38
+2026-11-28 03:02:18,477 - aiogram.event - INFO - Update id=924769797 is handled. Duration 139 ms by bot id=9228971316
+2026-11-28 03:02:22,718 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:02:22,974 - aiogram.event - INFO - Update id=924769798 is handled. Duration 395 ms by bot id=9228971316
+2026-11-28 03:02:24,279 - root - INFO - a/car_input?k=minRead&id=38
+2026-11-28 03:02:24,398 - aiogram.event - INFO - Update id=924769799 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 03:02:24,729 - apscheduler.scheduler - INFO - Removed job 57faf8fe513b498684cfce810b24d562
+2026-11-28 03:02:24,730 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:02:24 CST], next run at: 2026-11-28 09:02:24 CST)" (scheduled at 2026-11-28 09:02:24.717590+08:00)
+2026-11-28 03:02:24,832 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:02:24 CST], next run at: 2026-11-28 09:02:24 CST)" executed successfully
+2026-11-28 03:02:51,321 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:02:51,569 - aiogram.event - INFO - Update id=924769800 is handled. Duration 410 ms by bot id=9228971316
+2026-11-28 03:02:53,333 - apscheduler.scheduler - INFO - Removed job 0c7c1eee35424e46a37cffbdc891ba54
+2026-11-28 03:02:53,333 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:02:53 CST], next run at: 2026-11-28 09:02:53 CST)" (scheduled at 2026-11-28 09:02:53.320761+08:00)
+2026-11-28 03:02:53,420 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:02:53 CST], next run at: 2026-11-28 09:02:53 CST)" executed successfully
+2026-11-28 03:02:53,917 - root - INFO - a/car_ch_state?fleet=38&state=0
+2026-11-28 03:02:54,044 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:02:54,174 - aiogram.event - INFO - Update id=924769801 is handled. Duration 262 ms by bot id=9228971316
+2026-11-28 03:02:56,045 - apscheduler.scheduler - INFO - Removed job 5d00de0c024d497c91425fedc4793723
+2026-11-28 03:02:56,046 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:02:56 CST], next run at: 2026-11-28 09:02:56 CST)" (scheduled at 2026-11-28 09:02:56.044189+08:00)
+2026-11-28 03:02:56,180 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:02:56 CST], next run at: 2026-11-28 09:02:56 CST)" executed successfully
+2026-11-28 03:02:57,711 - root - INFO - a/car_channel
+2026-11-28 03:02:57,827 - aiogram.event - INFO - Update id=924769802 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 03:03:00,170 - root - INFO - a/car_channel?page=20
+2026-11-28 03:03:00,290 - aiogram.event - INFO - Update id=924769803 is handled. Duration 128 ms by bot id=9228971316
+2026-11-28 03:03:03,078 - root - INFO - a/car_fleet?fleet=37
+2026-11-28 03:03:03,217 - aiogram.event - INFO - Update id=924769804 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 03:03:06,265 - root - INFO - a/car_channel
+2026-11-28 03:03:06,387 - aiogram.event - INFO - Update id=924769805 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 03:03:07,308 - root - INFO - a/car_channel?page=20
+2026-11-28 03:03:07,437 - aiogram.event - INFO - Update id=924769806 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 03:03:14,159 - root - INFO - a/car_input?k=addCar
+2026-11-28 03:03:14,274 - aiogram.event - INFO - Update id=924769807 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 03:03:18,354 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:03:18,579 - aiogram.event - INFO - Update id=924769808 is handled. Duration 369 ms by bot id=9228971316
+2026-11-28 03:03:19,788 - root - INFO - a/car_channel?page=20
+2026-11-28 03:03:19,915 - aiogram.event - INFO - Update id=924769809 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 03:03:20,364 - apscheduler.scheduler - INFO - Removed job 0b3e49bf4b674055a06bdd9288b98891
+2026-11-28 03:03:20,365 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:03:20 CST], next run at: 2026-11-28 09:03:20 CST)" (scheduled at 2026-11-28 09:03:20.354804+08:00)
+2026-11-28 03:03:20,490 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:03:20 CST], next run at: 2026-11-28 09:03:20 CST)" executed successfully
+2026-11-28 03:03:21,742 - root - INFO - a/car_fleet?fleet=39
+2026-11-28 03:03:21,873 - aiogram.event - INFO - Update id=924769810 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 03:03:23,159 - root - INFO - a/car_input?k=minSub&id=39
+2026-11-28 03:03:23,304 - aiogram.event - INFO - Update id=924769811 is handled. Duration 153 ms by bot id=9228971316
+2026-11-28 03:03:27,453 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:03:27,674 - aiogram.event - INFO - Update id=924769812 is handled. Duration 352 ms by bot id=9228971316
+2026-11-28 03:03:29,060 - root - INFO - a/car_input?k=minRead&id=39
+2026-11-28 03:03:29,174 - aiogram.event - INFO - Update id=924769813 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 03:03:29,459 - apscheduler.scheduler - INFO - Removed job 131fd0e4ba28485f9ffaa539b9a92e25
+2026-11-28 03:03:29,460 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:03:29 CST], next run at: 2026-11-28 09:03:29 CST)" (scheduled at 2026-11-28 09:03:29.453097+08:00)
+2026-11-28 03:03:29,561 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:03:29 CST], next run at: 2026-11-28 09:03:29 CST)" executed successfully
+2026-11-28 03:03:33,915 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:03:34,147 - aiogram.event - INFO - Update id=924769814 is handled. Duration 368 ms by bot id=9228971316
+2026-11-28 03:03:35,928 - apscheduler.scheduler - INFO - Removed job 6a53088fe1f54bc299606dad99f6df22
+2026-11-28 03:03:35,928 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:03:35 CST], next run at: 2026-11-28 09:03:35 CST)" (scheduled at 2026-11-28 09:03:35.915716+08:00)
+2026-11-28 03:03:36,030 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:03:35 CST], next run at: 2026-11-28 09:03:35 CST)" executed successfully
+2026-11-28 03:03:37,510 - root - INFO - a/car_ch_state?fleet=39&state=0
+2026-11-28 03:03:37,633 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:03:37,747 - aiogram.event - INFO - Update id=924769815 is handled. Duration 240 ms by bot id=9228971316
+2026-11-28 03:03:38,947 - root - INFO - a/car_channel
+2026-11-28 03:03:39,063 - aiogram.event - INFO - Update id=924769816 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 03:03:39,642 - apscheduler.scheduler - INFO - Removed job 88b4608a5e5a4e78acc3599e8199aeb1
+2026-11-28 03:03:39,642 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:03:39 CST], next run at: 2026-11-28 09:03:39 CST)" (scheduled at 2026-11-28 09:03:39.633153+08:00)
+2026-11-28 03:03:39,732 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:03:39 CST], next run at: 2026-11-28 09:03:39 CST)" executed successfully
+2026-11-28 03:03:41,649 - root - INFO - a/car_channel?page=20
+2026-11-28 03:03:41,805 - aiogram.event - INFO - Update id=924769817 is handled. Duration 159 ms by bot id=9228971316
+2026-11-28 03:03:46,363 - root - INFO - a/car_input?k=addCar
+2026-11-28 03:03:46,477 - aiogram.event - INFO - Update id=924769818 is handled. Duration 117 ms by bot id=9228971316
+2026-11-28 03:03:49,308 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:03:49,534 - aiogram.event - INFO - Update id=924769819 is handled. Duration 373 ms by bot id=9228971316
+2026-11-28 03:03:50,666 - root - INFO - a/car_channel?page=20
+2026-11-28 03:03:50,825 - aiogram.event - INFO - Update id=924769820 is handled. Duration 164 ms by bot id=9228971316
+2026-11-28 03:03:51,323 - apscheduler.scheduler - INFO - Removed job 63e450c1153d4f11a7a37f36277b0d6d
+2026-11-28 03:03:51,324 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:03:51 CST], next run at: 2026-11-28 09:03:51 CST)" (scheduled at 2026-11-28 09:03:51.307748+08:00)
+2026-11-28 03:03:51,447 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:03:51 CST], next run at: 2026-11-28 09:03:51 CST)" executed successfully
+2026-11-28 03:03:53,617 - root - INFO - a/car_fleet?fleet=40
+2026-11-28 03:03:53,751 - aiogram.event - INFO - Update id=924769821 is handled. Duration 137 ms by bot id=9228971316
+2026-11-28 03:03:55,164 - root - INFO - a/car_input?k=minSub&id=40
+2026-11-28 03:03:55,268 - aiogram.event - INFO - Update id=924769822 is handled. Duration 107 ms by bot id=9228971316
+2026-11-28 03:03:59,694 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:03:59,913 - aiogram.event - INFO - Update id=924769823 is handled. Duration 362 ms by bot id=9228971316
+2026-11-28 03:04:01,166 - root - INFO - a/car_input?k=minRead&id=40
+2026-11-28 03:04:01,276 - aiogram.event - INFO - Update id=924769824 is handled. Duration 115 ms by bot id=9228971316
+2026-11-28 03:04:01,702 - apscheduler.scheduler - INFO - Removed job 92ae61e068fe4abfa4a4afb8441029dd
+2026-11-28 03:04:01,702 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:04:01 CST], next run at: 2026-11-28 09:04:01 CST)" (scheduled at 2026-11-28 09:04:01.693598+08:00)
+2026-11-28 03:04:01,784 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:04:01 CST], next run at: 2026-11-28 09:04:01 CST)" executed successfully
+2026-11-28 03:04:06,020 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:04:06,233 - aiogram.event - INFO - Update id=924769825 is handled. Duration 363 ms by bot id=9228971316
+2026-11-28 03:04:07,647 - root - INFO - a/car_ch_state?fleet=40&state=0
+2026-11-28 03:04:07,777 - apscheduler.scheduler - INFO - Added job "timeJob" to job store "default"
+2026-11-28 03:04:07,916 - aiogram.event - INFO - Update id=924769826 is handled. Duration 274 ms by bot id=9228971316
+2026-11-28 03:04:08,024 - apscheduler.scheduler - INFO - Removed job 2c605264f311449dbe01140ed2020353
+2026-11-28 03:04:08,025 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:04:08 CST], next run at: 2026-11-28 09:04:08 CST)" (scheduled at 2026-11-28 09:04:08.019966+08:00)
+2026-11-28 03:04:08,109 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:04:08 CST], next run at: 2026-11-28 09:04:08 CST)" executed successfully
+2026-11-28 03:04:09,084 - root - INFO - a/car_channel
+2026-11-28 03:04:09,215 - aiogram.event - INFO - Update id=924769827 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 03:04:09,780 - apscheduler.scheduler - INFO - Removed job f951e8c57c1d4042b3f5906568ec8c6b
+2026-11-28 03:04:09,780 - apscheduler.executors.default - INFO - Running job "timeJob (trigger: date[2026-11-28 09:04:09 CST], next run at: 2026-11-28 09:04:09 CST)" (scheduled at 2026-11-28 09:04:09.777263+08:00)
+2026-11-28 03:04:09,882 - apscheduler.executors.default - INFO - Job "timeJob (trigger: date[2026-11-28 09:04:09 CST], next run at: 2026-11-28 09:04:09 CST)" executed successfully
+2026-11-28 03:04:11,084 - root - INFO - a/car_channel?page=20
+2026-11-28 03:04:11,213 - aiogram.event - INFO - Update id=924769828 is handled. Duration 132 ms by bot id=9228971316
+2026-11-28 03:04:14,046 - root - INFO - a/car_channel?page=0
+2026-11-28 03:04:14,172 - aiogram.event - INFO - Update id=924769829 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 03:04:15,088 - root - INFO - a/admin
+2026-11-28 03:04:15,217 - aiogram.event - INFO - Update id=924769830 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 03:04:17,800 - aiogram.event - INFO - Update id=924769831 is handled. Duration 237 ms by bot id=9228971316
+2026-11-28 03:04:18,658 - root - INFO - r/channel
+2026-11-28 03:04:18,794 - aiogram.event - INFO - Update id=924769832 is handled. Duration 141 ms by bot id=9228971316
+2026-11-28 03:04:20,284 - root - INFO - r/channel?page=30
+2026-11-28 03:04:20,414 - aiogram.event - INFO - Update id=924769833 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 03:04:22,078 - root - INFO - r/channel?page=0
+2026-11-28 03:04:22,229 - aiogram.event - INFO - Update id=924769834 is handled. Duration 157 ms by bot id=9228971316
+2026-11-28 03:04:26,545 - root - INFO - r/index
+2026-11-28 03:04:26,714 - aiogram.event - INFO - Update id=924769835 is handled. Duration 175 ms by bot id=9228971316
+2026-11-28 03:05:08,756 - root - INFO - r/channel
+2026-11-28 03:05:08,881 - aiogram.event - INFO - Update id=924769836 is handled. Duration 136 ms by bot id=9228971316
+2026-11-28 03:05:10,393 - root - INFO - r/channel?page=30
+2026-11-28 03:05:10,511 - aiogram.event - INFO - Update id=924769837 is handled. Duration 122 ms by bot id=9228971316
+2026-11-28 03:05:12,499 - root - INFO - r/channel?page=0
+2026-11-28 03:05:12,630 - aiogram.event - INFO - Update id=924769838 is handled. Duration 135 ms by bot id=9228971316
+2026-11-28 03:05:16,060 - root - INFO - r/index
+2026-11-28 03:05:16,177 - aiogram.event - INFO - Update id=924769839 is handled. Duration 127 ms by bot id=9228971316
+2026-11-28 03:05:20,454 - aiogram.event - INFO - Update id=924769840 is handled. Duration 116 ms by bot id=9228971316
+2026-11-28 03:05:57,178 - aiogram.event - INFO - Update id=924769841 is handled. Duration 231 ms by bot id=9228971316
+2026-11-28 03:59:18,116 - redis.connection - WARNING - Server/proxy at 127.0.0.1:6379 does not support HELLO (RESP3). Falling back to RESP2. To silence this warning, set protocol=2 explicitly or upgrade your server/proxy. Module commands (JSON, Search, TimeSeries, Bloom, vector sets) do not adapt their response parsers after automatic fallback; set protocol=2 explicitly before using them.
+2026-11-28 03:59:18,235 - root - CRITICAL - Успешный запуск (aiogram 3)
+2026-11-28 03:59:18,244 - root - CRITICAL - Загружен файл конфигурации: {'adminGroup': '-', 'msgGroup': '-', 'notifyType': '1', 'rejectText': ['В этой подборке уже нет мест, выберите другую', 'Не соответствует тематике', 'Низкое качество контента', 'Недостаточно просмотров'], 'restrict_limit': '60'}
+2026-11-28 03:59:18,247 - apscheduler.scheduler - INFO - Scheduler started
+2026-11-28 03:59:18,249 - apscheduler.scheduler - INFO - Added job "convoyDriving" to job store "default"
+2026-11-28 03:59:18,249 - root - CRITICAL - Время выполнения планировщика: convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 10:29:18 CST)
+2026-11-28 03:59:18,853 - aiogram.dispatcher - INFO - Start polling
+2026-11-28 03:59:18,925 - aiogram.dispatcher - INFO - Run polling for bot @GetTandemBot id=9228971316 - 'GetTandem'
+2026-11-28 03:59:19,016 - root - INFO - r/channel
+2026-11-28 03:59:19,333 - aiogram.event - INFO - Update id=924769848 is handled. Duration 321 ms by bot id=9228971316
+2026-11-28 03:59:20,986 - root - INFO - r/index
+2026-11-28 03:59:21,215 - aiogram.event - INFO - Update id=924769849 is handled. Duration 232 ms by bot id=9228971316
+2026-11-28 03:59:22,822 - root - INFO - r/channel
+2026-11-28 03:59:22,939 - aiogram.event - INFO - Update id=924769850 is handled. Duration 121 ms by bot id=9228971316
+2026-11-28 03:59:23,953 - root - INFO - r/index
+2026-11-28 03:59:24,069 - aiogram.event - INFO - Update id=924769851 is handled. Duration 120 ms by bot id=9228971316
+2026-11-28 03:59:24,997 - root - INFO - r/channel
+2026-11-28 03:59:25,133 - aiogram.event - INFO - Update id=924769852 is handled. Duration 140 ms by bot id=9228971316
+2026-11-28 03:59:26,018 - root - INFO - r/channel?page=30
+2026-11-28 03:59:26,138 - aiogram.event - INFO - Update id=924769853 is handled. Duration 124 ms by bot id=9228971316
+2026-11-28 03:59:29,836 - root - INFO - r/channel?page=0
+2026-11-28 03:59:29,964 - aiogram.event - INFO - Update id=924769854 is handled. Duration 131 ms by bot id=9228971316
+2026-11-28 03:59:30,936 - root - INFO - r/index
+2026-11-28 03:59:31,079 - aiogram.event - INFO - Update id=924769855 is handled. Duration 146 ms by bot id=9228971316
+2026-11-28 04:00:27,203 - redis.connection - WARNING - Server/proxy at 127.0.0.1:6379 does not support HELLO (RESP3). Falling back to RESP2. To silence this warning, set protocol=2 explicitly or upgrade your server/proxy. Module commands (JSON, Search, TimeSeries, Bloom, vector sets) do not adapt their response parsers after automatic fallback; set protocol=2 explicitly before using them.
+2026-11-28 04:00:27,260 - root - CRITICAL - Успешный запуск (aiogram 3)
+2026-11-28 04:00:27,268 - root - CRITICAL - Загружен файл конфигурации: {'adminGroup': '-', 'msgGroup': '-', 'notifyType': '1', 'rejectText': ['В этой подборке уже нет мест, выберите другую', 'Не соответствует тематике', 'Низкое качество контента', 'Недостаточно просмотров'], 'restrict_limit': '60'}
+2026-11-28 04:00:27,269 - apscheduler.scheduler - INFO - Scheduler started
+2026-11-28 04:00:27,272 - apscheduler.scheduler - INFO - Added job "convoyDriving" to job store "default"
+2026-11-28 04:00:27,272 - root - CRITICAL - Время выполнения планировщика: convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 10:30:27 CST)
+2026-11-28 04:00:27,814 - aiogram.dispatcher - INFO - Start polling
+2026-11-28 04:00:27,892 - aiogram.dispatcher - INFO - Run polling for bot @GetTandemBot id=9228971316 - 'GetTandem'
+2026-11-28 04:00:44,436 - root - INFO - r/channel
+2026-11-28 04:00:44,737 - aiogram.event - INFO - Update id=924769856 is handled. Duration 304 ms by bot id=9228971316
+2026-11-28 04:00:50,517 - root - INFO - r/channel?page=30
+2026-11-28 04:00:50,650 - aiogram.event - INFO - Update id=924769857 is handled. Duration 137 ms by bot id=9228971316
+2026-11-28 04:00:58,267 - root - INFO - r/channel?page=0
+2026-11-28 04:00:58,382 - aiogram.event - INFO - Update id=924769858 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 04:00:59,243 - root - INFO - r/channel?page=30
+2026-11-28 04:00:59,353 - aiogram.event - INFO - Update id=924769859 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 04:00:59,997 - root - INFO - r/index
+2026-11-28 04:01:00,183 - aiogram.event - INFO - Update id=924769860 is handled. Duration 189 ms by bot id=9228971316
+2026-11-28 04:01:02,289 - root - INFO - r/channel
+2026-11-28 04:01:02,413 - aiogram.event - INFO - Update id=924769861 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 04:01:03,296 - root - INFO - r/channel?page=30
+2026-11-28 04:01:03,417 - aiogram.event - INFO - Update id=924769862 is handled. Duration 124 ms by bot id=9228971316
+2026-11-28 04:01:06,149 - root - INFO - r/channel?page=0
+2026-11-28 04:01:06,278 - aiogram.event - INFO - Update id=924769863 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 04:01:10,446 - root - INFO - r/index
+2026-11-28 04:01:10,586 - aiogram.event - INFO - Update id=924769864 is handled. Duration 144 ms by bot id=9228971316
+2026-11-28 04:01:11,950 - root - INFO - r/instruction
+2026-11-28 04:01:12,087 - aiogram.event - INFO - Update id=924769865 is handled. Duration 140 ms by bot id=9228971316
+2026-11-28 04:01:14,919 - root - INFO - r/index
+2026-11-28 04:01:15,028 - aiogram.event - INFO - Update id=924769866 is handled. Duration 112 ms by bot id=9228971316
+2026-11-28 04:01:24,435 - root - INFO - r/channel
+2026-11-28 04:01:24,568 - aiogram.event - INFO - Update id=924769867 is handled. Duration 136 ms by bot id=9228971316
+2026-11-28 04:01:25,702 - root - INFO - r/channel?page=30
+2026-11-28 04:01:25,850 - aiogram.event - INFO - Update id=924769868 is handled. Duration 150 ms by bot id=9228971316
+2026-11-28 04:01:26,715 - root - INFO - r/index
+2026-11-28 04:01:26,830 - aiogram.event - INFO - Update id=924769869 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 04:09:59,203 - root - INFO - r/channel
+2026-11-28 04:09:59,333 - aiogram.event - INFO - Update id=924769870 is handled. Duration 134 ms by bot id=9228971316
+2026-11-28 04:10:00,643 - root - INFO - r/index
+2026-11-28 04:10:00,768 - aiogram.event - INFO - Update id=924769871 is handled. Duration 129 ms by bot id=9228971316
+2026-11-28 04:10:01,751 - root - INFO - r/channel
+2026-11-28 04:10:01,872 - aiogram.event - INFO - Update id=924769872 is handled. Duration 125 ms by bot id=9228971316
+2026-11-28 04:10:05,371 - root - INFO - r/index
+2026-11-28 04:10:05,487 - aiogram.event - INFO - Update id=924769873 is handled. Duration 119 ms by bot id=9228971316
+2026-11-28 04:10:39,040 - aiogram.event - INFO - Update id=924769874 is handled. Duration 1083 ms by bot id=9228971316
+2026-11-28 04:11:51,745 - root - INFO - r/channel
+2026-11-28 04:11:51,883 - aiogram.event - INFO - Update id=924769875 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 04:11:56,499 - root - INFO - r/channel?page=30
+2026-11-28 04:11:56,613 - aiogram.event - INFO - Update id=924769876 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 04:12:05,661 - root - INFO - r/channel?page=0
+2026-11-28 04:12:05,798 - aiogram.event - INFO - Update id=924769877 is handled. Duration 141 ms by bot id=9228971316
+2026-11-28 04:12:06,814 - root - INFO - r/channel?page=30
+2026-11-28 04:12:06,927 - aiogram.event - INFO - Update id=924769878 is handled. Duration 118 ms by bot id=9228971316
+2026-11-28 04:12:07,641 - root - INFO - r/index
+2026-11-28 04:12:07,841 - aiogram.event - INFO - Update id=924769879 is handled. Duration 203 ms by bot id=9228971316
+2026-11-28 04:16:58,226 - root - INFO - r/channel
+2026-11-28 04:16:58,354 - aiogram.event - INFO - Update id=924769880 is handled. Duration 133 ms by bot id=9228971316
+2026-11-28 04:16:59,654 - root - INFO - r/channel?page=30
+2026-11-28 04:16:59,920 - aiogram.event - INFO - Update id=924769881 is handled. Duration 269 ms by bot id=9228971316
+2026-11-28 04:17:01,323 - root - INFO - r/channel?page=0
+2026-11-28 04:17:01,500 - aiogram.event - INFO - Update id=924769882 is handled. Duration 181 ms by bot id=9228971316
+2026-11-28 04:17:02,199 - root - INFO - r/channel?page=30
+2026-11-28 04:17:02,310 - aiogram.event - INFO - Update id=924769883 is handled. Duration 114 ms by bot id=9228971316
+2026-11-28 04:17:03,797 - root - INFO - r/channel?page=0
+2026-11-28 04:17:03,993 - aiogram.event - INFO - Update id=924769884 is handled. Duration 199 ms by bot id=9228971316
+2026-11-28 04:17:05,169 - root - INFO - r/index
+2026-11-28 04:17:05,291 - aiogram.event - INFO - Update id=924769885 is handled. Duration 126 ms by bot id=9228971316
+2026-11-28 04:18:26,711 - aiogram.event - INFO - Update id=924769886 is handled. Duration 208 ms by bot id=9228971316
+2026-11-28 04:18:40,250 - aiogram.event - INFO - Update id=924769887 is handled. Duration 107 ms by bot id=9228971316
+2026-11-28 04:18:41,234 - root - INFO - a/ad
+2026-11-28 04:18:41,354 - aiogram.event - INFO - Update id=924769888 is handled. Duration 123 ms by bot id=9228971316
+2026-11-28 04:18:43,112 - root - INFO - a/admin
+2026-11-28 04:18:43,208 - aiogram.event - INFO - Update id=924769889 is handled. Duration 99 ms by bot id=9228971316
+2026-11-28 04:18:56,718 - aiogram.event - INFO - Update id=924769890 is handled. Duration 290 ms by bot id=9228971316
+2026-11-28 04:30:27,287 - apscheduler.executors.default - INFO - Running job "convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 11:00:27 CST)" (scheduled at 2026-11-28 10:30:27.271882+08:00)
+2026-11-28 04:30:27,289 - root - INFO - Запуск рассылки
+2026-11-28 04:30:31,201 - apscheduler.executors.default - INFO - Job "convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 11:00:27 CST)" executed successfully
+2026-11-28 04:50:05,049 - root - INFO - r/channel
+2026-11-28 04:50:05,253 - aiogram.event - INFO - Update id=924769891 is handled. Duration 207 ms by bot id=9228971316
+2026-11-28 04:50:06,710 - root - INFO - r/index
+2026-11-28 04:50:06,905 - aiogram.event - INFO - Update id=924769892 is handled. Duration 199 ms by bot id=9228971316
+2026-11-28 04:58:05,314 - redis.connection - WARNING - Server/proxy at 127.0.0.1:6379 does not support HELLO (RESP3). Falling back to RESP2. To silence this warning, set protocol=2 explicitly or upgrade your server/proxy. Module commands (JSON, Search, TimeSeries, Bloom, vector sets) do not adapt their response parsers after automatic fallback; set protocol=2 explicitly before using them.
+2026-11-28 04:58:05,386 - root - CRITICAL - Успешный запуск (aiogram 3)
+2026-11-28 04:58:05,393 - root - CRITICAL - Загружен файл конфигурации: {'adminGroup': '-', 'msgGroup': '-', 'notifyType': '1', 'rejectText': ['В этой подборке уже нет мест, выберите другую', 'Не соответствует тематике', 'Низкое качество контента', 'Недостаточно просмотров'], 'restrict_limit': '60'}
+2026-11-28 04:58:05,395 - apscheduler.scheduler - INFO - Scheduler started
+2026-11-28 04:58:05,399 - apscheduler.scheduler - INFO - Added job "convoyDriving" to job store "default"
+2026-11-28 04:58:05,399 - root - CRITICAL - Время выполнения планировщика: convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 11:28:05 CST)
+2026-11-28 04:58:05,922 - aiogram.dispatcher - INFO - Start polling
+2026-11-28 04:58:06,012 - aiogram.dispatcher - INFO - Run polling for bot @GetTandemBot id=9228971316 - 'GetTandem'
+2026-11-28 04:58:22,700 - redis.connection - WARNING - Server/proxy at 127.0.0.1:6379 does not support HELLO (RESP3). Falling back to RESP2. To silence this warning, set protocol=2 explicitly or upgrade your server/proxy. Module commands (JSON, Search, TimeSeries, Bloom, vector sets) do not adapt their response parsers after automatic fallback; set protocol=2 explicitly before using them.
+2026-11-28 04:58:22,758 - root - CRITICAL - Успешный запуск (aiogram 3)
+2026-11-28 04:58:22,764 - root - CRITICAL - Загружен файл конфигурации: {'adminGroup': '-', 'msgGroup': '-', 'notifyType': '1', 'rejectText': ['В этой подборке уже нет мест, выберите другую', 'Не соответствует тематике', 'Низкое качество контента', 'Недостаточно просмотров'], 'restrict_limit': '60'}
+2026-11-28 04:58:22,766 - apscheduler.scheduler - INFO - Scheduler started
+2026-11-28 04:58:22,768 - apscheduler.scheduler - INFO - Added job "convoyDriving" to job store "default"
+2026-11-28 04:58:22,768 - root - CRITICAL - Время выполнения планировщика: convoyDriving (trigger: interval[0:30:00], next run at: 2026-11-28 11:28:22 CST)
+2026-11-28 04:58:23,377 - aiogram.dispatcher - INFO - Start polling
+2026-11-28 04:58:23,468 - aiogram.dispatcher - INFO - Run polling for bot @GetTandemBot id=9228971316 - 'GetTandem'
+2026-11-28 04:58:39,389 - root - INFO - r/channel
+2026-11-28 04:58:39,695 - aiogram.event - INFO - Update id=924769893 is handled. Duration 309 ms by bot id=9228971316
+2026-11-28 04:58:41,944 - root - INFO - r/channel?page=30
+2026-11-28 04:58:42,082 - aiogram.event - INFO - Update id=924769894 is handled. Duration 142 ms by bot id=9228971316
+2026-11-28 04:58:44,030 - root - INFO - r/index
+2026-11-28 04:58:44,251 - aiogram.event - INFO - Update id=924769895 is handled. Duration 225 ms by bot id=9228971316
+2026-11-28 04:59:04,899 - aiogram.event - INFO - Update id=924769896 is handled. Duration 228 ms by bot id=9228971316
